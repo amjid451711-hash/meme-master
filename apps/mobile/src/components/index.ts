@@ -7,6 +7,7 @@ export { ErrorState } from './ErrorState';
 export { GameButton } from './GameButton';
 export { LeaderboardRow } from './LeaderboardRow';
 export { LoadingSkeleton } from './LoadingSkeleton';
+export { MemeImage } from './MemeImage';
 export { MemeCard } from './MemeCard';
 export { ScorePop } from './ScorePop';
 export { TimerRing } from './TimerRing';

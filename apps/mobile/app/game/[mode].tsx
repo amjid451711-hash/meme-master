@@ -1,7 +1,8 @@
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Alert, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
-import { ErrorState, GameButton, LoadingSkeleton, ScorePop, TimerRing } from '../../src/components';
+import { ErrorState, GameButton, LoadingSkeleton, MemeImage, ScorePop, TimerRing } from '../../src/components';
+import { getQuestionImage } from '../../src/data/memeImages';
 import { getMode } from '../../src/data/modes';
 import { useAuth } from '../../src/services/auth';
 import {
@@ -43,10 +44,12 @@ import { useTheme } from '../../src/theme';
  * 0. A round cannot START offline — start-session needs the server,
  * so that case shows an honest offline error instead of a fake round.
  *
- * Sound/video modes: the Stage 1 seed has no audio/video files
- * (media_url is null for every question), so clues are described in
- * words in the question text — the instructions say so honestly
- * instead of pretending media plays.
+ * Pictures (2026-11-30): every question now shows an original cartoon
+ * picture of the meme it is about (see src/data/memeImages.ts — 35
+ * pictures, one per meme format and one per caption scene). Sound and
+ * video clues are still described in words — the seed has no audio or
+ * video files — but the picture shows the meme the clue comes from.
+ * Real video playback is not in this build.
  */
 
 type Phase = 'instructions' | 'loading' | 'playing' | 'feedback' | 'result';
@@ -84,9 +87,9 @@ const initialTotals: Totals = { points: 0, correct: 0, coins: 0, xp: 0, answered
 /** Per-mode clue note shown on the instructions sheet. */
 const CLUE_NOTES: Record<string, string> = {
   'guess-the-meme-sound':
-    'Sound clues are described in words — the Stage 1 question set has no audio files yet.',
+    'The picture shows the meme the sound comes from — the sound itself is described in words for now.',
   'guess-the-video':
-    'Video clues are described in words — the Stage 1 question set has no video files yet.',
+    'The picture shows the viral video meme as a still — video playback is not in this build yet.',
   'hidden-meme': 'Only a small cropped detail is described — name the meme from that detail.',
   'emoji-meme': 'Decode the emoji sequence in the question.',
   'true-or-false': 'Read the statement and pick the right verdict from the four options.',
@@ -481,7 +484,7 @@ export default function GameScreen() {
         <View style={[styles.sheet, { backgroundColor: theme.colors.surface }]}>
           <Text style={[styles.sheetTitle, { color: theme.colors.text }]}>How to play</Text>
           <Text style={[styles.sheetBody, { color: theme.colors.muted }]}>
-            • {ROUND_SIZE} live questions per round, drawn from this mode.{'\n'}• Each question has its own timer — shown on
+            • {ROUND_SIZE} live questions per round, drawn from this mode.{'\n'}• Every question shows a picture of the meme it is about.{'\n'}• Each question has its own timer — shown on
             the screen.{'\n'}• Scoring is done on the server: base points by difficulty (easy 100, medium 200, hard 300,
             expert 500) + time bonus up to 50% of base for fast answers + streak bonus for consecutive correct
             answers.{'\n'}• A correct answer earns coins by difficulty (easy 5, medium 10, hard 15, expert 25) and 1 XP
@@ -589,6 +592,7 @@ export default function GameScreen() {
 
   const visibleAnswers = current.answers.filter((a) => !eliminated.includes(a.id));
   const correctAnswer = current.answers.find((a) => a.isCorrect);
+  const imageSource = getQuestionImage(current);
   const showFeedback = phase === 'feedback' && feedback !== null;
 
   return (
@@ -602,6 +606,8 @@ export default function GameScreen() {
           </Text>
         </View>
       </View>
+
+      {imageSource ? <MemeImage key={current.id} source={imageSource} /> : null}
 
       <Text style={[styles.question, { color: theme.colors.text }]}>{current.questionText}</Text>
 
