@@ -33,8 +33,8 @@
   "name": "meme-master",
   "private": true,
   "scripts": {
-    "android": "expo start --android",
-    "ios": "expo start --ios",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
     "start": "expo start",
     "typecheck": "tsc --noEmit",
     "web": "expo start --web",
