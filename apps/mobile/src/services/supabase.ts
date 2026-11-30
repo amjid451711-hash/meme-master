@@ -17,16 +17,39 @@
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+import { Platform } from 'react-native';
 
 const url = process.env.EXPO_PUBLIC_SUPABASE_URL;
 const anonKey = process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY;
+
+/**
+ * SSR-safe storage (2026-11-30): the Expo dev server statically renders
+ * the web root in Node, where `window` does not exist. AsyncStorage's web
+ * implementation touches `window.localStorage` on getItem, so Supabase's
+ * initial session load crashed the whole dev server with
+ * "ReferenceError: window is not defined". During that server render we
+ * no-op storage (no session exists there anyway); in a real browser and
+ * on iOS/Android the real AsyncStorage is used untouched.
+ * NOTE: the guard is Platform.OS === 'web' AND window missing — React
+ * Native has no `window` global either, so a bare `typeof window`
+ * check would wrongly disable session persistence on phones.
+ */
+const isServerRender = Platform.OS === 'web' && typeof window === 'undefined';
+const safeStorage = {
+  getItem: (key: string): Promise<string | null> =>
+    isServerRender ? Promise.resolve(null) : AsyncStorage.getItem(key),
+  setItem: (key: string, value: string): Promise<void> =>
+    isServerRender ? Promise.resolve() : AsyncStorage.setItem(key, value),
+  removeItem: (key: string): Promise<void> =>
+    isServerRender ? Promise.resolve() : AsyncStorage.removeItem(key),
+};
 
 let client: SupabaseClient | null = null;
 
 if (url && anonKey) {
   client = createClient(url, anonKey, {
     auth: {
-      storage: AsyncStorage,
+      storage: safeStorage,
       autoRefreshToken: true,
       persistSession: true,
       detectSessionInUrl: false,
