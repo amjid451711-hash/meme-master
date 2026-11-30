@@ -1,1 +1,55 @@
-{"expo":{"android":{"adaptiveIcon":{"backgroundColor":"#0F1226","backgroundImage":"./assets/images/android-icon-background.png","foregroundImage":"./assets/images/android-icon-foreground.png","monochromeImage":"./assets/images/android-icon-monochrome.png"},"package":"com.shahidnisar.mememaster","predictiveBackGestureEnabled":false},"experiments":{"typedRoutes":true},"icon":"./assets/images/icon.png","ios":{"bundleIdentifier":"com.shahidnisar.mememaster","supportsTablet":true},"name":"MEME MASTER","orientation":"portrait","plugins":["expo-router",["expo-splash-screen",{"backgroundColor":"#0F1226","image":"./assets/images/splash-icon.png","resizeMode":"contain"}]],"scheme":"mememaster","slug":"meme-master","userInterfaceStyle":"automatic","version":"0.1.0","web":{"bundler":"metro","favicon":"./assets/images/favicon.png","output":"server"}}}
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F1226",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "package": "com.shahidnisar.mememaster",
+      "predictiveBackGestureEnabled": false
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "icon": "./assets/images/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.shahidnisar.mememaster",
+      "supportsTablet": true
+    },
+    "name": "MEME MASTER",
+    "orientation": "portrait",
+    "owner": "shahidnisar",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0F1226",
+          "image": "./assets/images/splash-icon.png",
+          "resizeMode": "contain"
+        }
+      ]
+    ],
+    "scheme": "mememaster",
+    "slug": "meme-master",
+    "userInterfaceStyle": "automatic",
+    "version": "0.1.0",
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png",
+      "output": "server"
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "94d05396-3993-4f5a-a97c-497adf54bac3"
+      }
+    }
+  }
+}
