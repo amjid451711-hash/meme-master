@@ -1,0 +1,40 @@
+# ============================================================================
+# MEME MASTER — Supabase config (PLACEHOLDER)
+# -----------------------------------------------------------------------------
+# Placeholder — replace after `supabase init` / `supabase link`.
+# No live project exists yet, so project_id below is a placeholder name,
+# not a real Supabase project ref, and no real credentials are stored here.
+# After linking, regenerate this file with `supabase init` and keep secrets
+# out of version control.
+# ============================================================================
+
+project_id = "meme-master"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[auth]
+enabled = true
+port = 9999
+# Providers (Google / Apple) are enabled in the Supabase dashboard after
+# the project is created — nothing is configured here yet.
+enable_signup = true
+
+[storage]
+enabled = true
+
+[edge_runtime]
+enabled = true
+port = 54321

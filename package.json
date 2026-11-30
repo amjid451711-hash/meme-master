@@ -1,0 +1,1 @@
+{"description":"MEME MASTER — Guess It. Laugh. Challenge Everyone. Expo mobile app + Next.js admin, Supabase backend.","engines":{"node":">=20"},"name":"meme-master","private":true,"scripts":{"lint":"echo \"lint: not configured yet (Stage 1 Step 1)\"","typecheck":"npm run typecheck --workspaces --if-present"},"version":"0.1.0","workspaces":["apps/*","packages/*"]}

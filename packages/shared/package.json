@@ -1,0 +1,1 @@
+{"description":"Shared types, scoring/XP/coin logic, i18n and constants for MEME MASTER.","devDependencies":{"typescript":"^5.6.3"},"main":"dist/index.js","name":"@meme-master/shared","private":true,"scripts":{"build":"tsc","typecheck":"tsc --noEmit"},"types":"dist/index.d.ts","version":"0.1.0"}
