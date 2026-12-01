@@ -2,18 +2,18 @@
  * Live catalog (Stage 1, Step 4) — Home + Play hub read from Supabase.
  *
  * Sources of truth in the live database (meme-master, ref
- * owzfpenjxdubaliycufn; migrations 0001–0004, seed verified 150
- * questions / 600 answers):
+ * owzfpenjxdubaliycufn; migrations 0001–0007, seed verified 35
+ * questions / 140 answers after the 2026-12-01 dedupe):
  *   meme_categories — 12 rows, ordered by sort_order.
  *   game_modes      — 20 rows; status 'active' means playable in
- *                     Stage 1. The DB is authoritative: its 10 active
- *                     modes are guess-the-meme, guess-the-template,
- *                     emoji-meme, hidden-meme, complete-the-caption,
- *                     guess-the-meme-sound, guess-the-video,
- *                     guess-the-character, true-or-false, speed-round.
- *                     (meme-differences / meme-puzzle are coming_soon
- *                     in the DB even though an earlier local list had
- *                     them enabled — see src/data/modes.ts.)
+ *                     Stage 1. The DB is authoritative: its 5 active
+ *                     modes are guess-the-meme, emoji-meme,
+ *                     hidden-meme, complete-the-caption, true-or-false.
+ *                     (The 5 similar modes were removed 2026-12-01 by
+ *                     migration 0007; meme-differences / meme-puzzle
+ *                     are coming_soon in the DB even though an earlier
+ *                     local list had them enabled — see
+ *                     src/data/modes.ts.)
  *   questions       — live rows only (is_active AND is_approved);
  *                     counted per mode / per category. No invented
  *                     numbers anywhere: a count shown in the UI is

@@ -147,3 +147,18 @@ Supabase CLI, which needs an access token the user creates:
 - Real-device testing (no device/emulator on this VM).
 - Google/Apple OAuth client IDs (see E).
 - EAS build / Play Store / App Store (Stage 4).
+
+## H. Dedupe (2026-12-01) — migration 0007
+User decision: no two games, questions or categories may repeat the same
+meme. `supabase/migrations/0007_dedupe_modes_questions_categories.sql`
+(paste the whole file in the SQL Editor, same window as §B):
+1. Deletes the 5 similar modes' questions + the 40 questions whose format
+   now lives in a different kept mode (answers cascade).
+2. Sets one category per format/scene (explicit kept-question ids).
+3. Deletes the 5 mode rows from `game_modes` (status only allows
+   active/coming_soon, and coming_soon would still show them as cards).
+Repo files updated to match: `supabase/seed/seed_questions.json` +
+`seed_questions.sql` (35 questions, same ids), `apps/mobile/src/data/modes.ts`
+(5 entries), game-screen instructions (no "10 questions" claim).
+Verify after running (the migration's own SELECTs): **questions 35,
+answers 140, active modes 5**; per-mode counts 5/5/5/5/15.

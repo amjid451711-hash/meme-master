@@ -20,8 +20,11 @@ import { useTheme } from '../../src/theme';
 /**
  * Shared game shell (Stage 1, Step 5) — LIVE rounds.
  *
- * A round is ROUND_SIZE (10) questions drawn shuffled from the mode's
- * live questions (active + approved only). Every question is scored
+ * A round is up to ROUND_SIZE (10) questions drawn shuffled from the
+ * mode's live questions (active + approved only). After the 2026-12-01
+ * dedupe the four format modes hold 5 questions each, so their rounds
+ * are 5 questions; complete-the-caption holds 15, so its rounds are 10.
+ * Every question is scored
  * SERVER-side through the designed Edge Function path (see
  * src/services/game.ts): one `start-session` per question when the
  * question is shown, then `submit-answer` on tap. The server returns
@@ -86,14 +89,9 @@ const initialTotals: Totals = { points: 0, correct: 0, coins: 0, xp: 0, answered
 
 /** Per-mode clue note shown on the instructions sheet. */
 const CLUE_NOTES: Record<string, string> = {
-  'guess-the-meme-sound':
-    'The picture shows the meme the sound comes from — the sound itself is described in words for now.',
-  'guess-the-video':
-    'The picture shows the viral video meme as a still — video playback is not in this build yet.',
   'hidden-meme': 'Only a small cropped detail is described — name the meme from that detail.',
   'emoji-meme': 'Decode the emoji sequence in the question.',
   'true-or-false': 'Read the statement and pick the right verdict from the four options.',
-  'speed-round': 'Fast-fire: only 10 seconds per question.',
 };
 
 export default function GameScreen() {
@@ -484,7 +482,7 @@ export default function GameScreen() {
         <View style={[styles.sheet, { backgroundColor: theme.colors.surface }]}>
           <Text style={[styles.sheetTitle, { color: theme.colors.text }]}>How to play</Text>
           <Text style={[styles.sheetBody, { color: theme.colors.muted }]}>
-            • {ROUND_SIZE} live questions per round, drawn from this mode.{'\n'}• Every question shows a picture of the meme it is about.{'\n'}• Each question has its own timer — shown on
+            • Each round draws live questions from this mode.{'\n'}• Every question shows a picture of the meme it is about.{'\n'}• Each question has its own timer — shown on
             the screen.{'\n'}• Scoring is done on the server: base points by difficulty (easy 100, medium 200, hard 300,
             expert 500) + time bonus up to 50% of base for fast answers + streak bonus for consecutive correct
             answers.{'\n'}• A correct answer earns coins by difficulty (easy 5, medium 10, hard 15, expert 25) and 1 XP

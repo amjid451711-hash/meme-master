@@ -1,2702 +1,632 @@
 [
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "pakistani",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "A meme format shows a man walking with his girlfriend turns to look at another woman while his girlfriend glares at him. What is this format called?",
-    "options": [
-      "Always Has Been",
-      "Wojak",
-      "Distracted Boyfriend",
-      "Coffin Dance"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Distracted Boyfriend format: a man walking with his girlfriend turns to look at another woman while his girlfriend glares at him.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "indian",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "A meme format shows a sweating man hesitating between two red buttons, unable to choose. What is this format called?",
-    "options": [
-      "Pepe the Frog",
-      "Wojak",
-      "This Is Fine",
-      "Two Buttons"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Two Buttons format: a sweating man hesitating between two red buttons, unable to choose.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "international",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "A meme format shows a Shiba Inu dog surrounded by short phrases in broken English and Comic Sans. What is this format called?",
-    "options": [
-      "Drake Hotline Bling",
-      "Woman Yelling at a Cat",
-      "Wojak",
-      "Doge"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Doge format: a Shiba Inu dog surrounded by short phrases in broken English and Comic Sans.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "classic",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "A meme format shows an anime character pointing at a butterfly and asking if it is a pigeon. What is this format called?",
-    "options": [
-      "Is This a Pigeon?",
-      "Pepe the Frog",
-      "Gigachad",
-      "Success Kid"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Is This a Pigeon? format: an anime character pointing at a butterfly and asking if it is a pigeon.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "trending",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "A meme format shows three panels showing panic, then calm, then panic again. What is this format called?",
-    "options": [
-      "Is This a Pigeon?",
-      "Panik Kalm Panik",
-      "Success Kid",
-      "Two Buttons"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Panik Kalm Panik format: three panels showing panic, then calm, then panic again.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "A meme format shows a smiling older man whose eyes show he is hiding pain. What is this format called?",
-    "options": [
-      "Grumpy Cat",
-      "Hide the Pain Harold",
-      "Batman Slapping Robin",
-      "Surprised Pikachu"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Hide the Pain Harold format: a smiling older man whose eyes show he is hiding pain.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "A meme format shows an ultra-muscular man with a chiselled jaw staring confidently at the camera. What is this format called?",
-    "options": [
-      "Rickroll",
-      "Pepe the Frog",
-      "Nyan Cat",
-      "Gigachad"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Gigachad format: an ultra-muscular man with a chiselled jaw staring confidently at the camera.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "A meme format shows a singer in an orange jacket rejecting something in the top panel and approving something else in the bottom panel. What is this format called?",
-    "options": [
-      "Left Exit 12",
-      "This Is Fine",
-      "Always Has Been",
-      "Drake Hotline Bling"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Drake Hotline Bling format: a singer in an orange jacket rejecting something in the top panel and approving something else in the bottom panel.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "school-college",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "A meme format shows a series of images showing a brain glowing brighter as an idea gets stranger. What is this format called?",
-    "options": [
-      "Always Has Been",
-      "Panik Kalm Panik",
-      "Expanding Brain",
-      "Surprised Pikachu"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Expanding Brain format: a series of images showing a brain glowing brighter as an idea gets stranger.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "office-life",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "A meme format shows a toddler at the beach pumping his fist with a determined look. What is this format called?",
-    "options": [
-      "Hide the Pain Harold",
-      "Panik Kalm Panik",
-      "Success Kid",
-      "Grumpy Cat"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Success Kid format: a toddler at the beach pumping his fist with a determined look.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "food",
-    "language": "en",
-    "difficulty": "hard",
-    "question_text": "A meme format shows a man sitting at a table in the street with a sign inviting people to change his mind. What is this format called?",
-    "options": [
-      "Pepe the Frog",
-      "Change My Mind",
-      "Drake Hotline Bling",
-      "Spider-Man Pointing"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Change My Mind format: a man sitting at a table in the street with a sign inviting people to change his mind.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "ai",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "ایک میم میں دکھایا گیا ہے: two astronauts in space, one saying 'Oh yeah, it's all...' before the other points a gun — اس فارمیٹ کا نام کیا ہے؟",
-    "options": [
-      "Wojak",
-      "Always Has Been",
-      "Hide the Pain Harold",
-      "Gigachad"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Always Has Been format: two astronauts in space, one saying 'Oh yeah, it's all...' before the other points a gun.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "pakistani",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "ایک میم میں دکھایا گیا ہے: a bearded man from a fantasy film warning that something is not simple — اس فارمیٹ کا نام کیا ہے؟",
-    "options": [
-      "Roll Safe",
-      "Hide the Pain Harold",
-      "One Does Not Simply",
-      "Surprised Pikachu"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the One Does Not Simply format: a bearded man from a fantasy film warning that something is not simple.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "indian",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Ek meme mein dikhaya gaya hai: a green cartoon frog with many expressions, from smug to sad — is format ka naam kya hai?",
-    "options": [
-      "Roll Safe",
-      "Pepe the Frog",
-      "Is This a Pigeon?",
-      "Surprised Pikachu"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Pepe the Frog format: a green cartoon frog with many expressions, from smug to sad.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-meme",
-    "question_type": "mcq",
-    "category": "international",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Ek meme mein dikhaya gaya hai: a woman shouting at a dinner table while a cat sits calmly in front of a plate of food — is format ka naam kya hai?",
-    "options": [
-      "Woman Yelling at a Cat",
-      "Grumpy Cat",
-      "Confused Math Lady",
-      "Expanding Brain"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Woman Yelling at a Cat format: a woman shouting at a dinner table while a cat sits calmly in front of a plate of food.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "indian",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme template fits this caption best? \"Guessed the answer on the exam. It was correct.\"",
-    "options": [
-      "Roll Safe",
-      "Spider-Man Pointing",
-      "Coffin Dance",
-      "Success Kid"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Success Kid format: a toddler at the beach pumping his fist with a determined look.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "international",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme template fits this caption best? \"Biryani is the best food in the world. Change my mind.\"",
-    "options": [
-      "Drake Hotline Bling",
-      "Coffin Dance",
-      "Change My Mind",
-      "Nyan Cat"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Change My Mind format: a man sitting at a table in the street with a sign inviting people to change his mind.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "classic",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme template fits this caption best? \"'Wait, it's all just one big exam season?' 'Always has been.'\"",
-    "options": [
-      "Spider-Man Pointing",
-      "Grumpy Cat",
-      "Always Has Been",
-      "Bernie Mittens"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Always Has Been format: two astronauts in space, one saying 'Oh yeah, it's all...' before the other points a gun.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "trending",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme template fits this caption best? \"One does not simply finish the syllabus in one night.\"",
-    "options": [
-      "One Does Not Simply",
-      "Left Exit 12",
-      "Gigachad",
-      "Hide the Pain Harold"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the One Does Not Simply format: a bearded man from a fantasy film warning that something is not simple.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme template fits this caption best? \"When the Wi-Fi disconnects during the online exam:\"",
-    "options": [
-      "Two Buttons",
-      "Batman Slapping Robin",
-      "Pepe the Frog",
-      "Always Has Been"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Pepe the Frog format: a green cartoon frog with many expressions, from smug to sad.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme template fits this caption best? \"Me explaining my diet plan. My stomach at midnight:\"",
-    "options": [
-      "Woman Yelling at a Cat",
-      "One Does Not Simply",
-      "Nyan Cat",
-      "Pawri Ho Rahi Hai"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Woman Yelling at a Cat format: a woman shouting at a dinner table while a cat sits calmly in front of a plate of food.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme template fits this caption best? \"My assignment deadline is tomorrow. Me, having not started:\"",
-    "options": [
-      "Panik Kalm Panik",
-      "Drake Hotline Bling",
-      "This Is Fine",
-      "Surprised Pikachu"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the This Is Fine format: a dog calmly sipping coffee in a room that is on fire.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "school-college",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme template fits this caption best? \"Never studied all semester. Failed the exam. Me:\"",
-    "options": [
-      "Drake Hotline Bling",
-      "Surprised Pikachu",
-      "Nyan Cat",
-      "Wojak"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Surprised Pikachu format: a yellow electric mouse character with its mouth wide open in shock.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "office-life",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme template fits this caption best? \"Me: going to sleep. My brain: remember that embarrassing thing from 2015.\"",
-    "options": [
-      "Bernie Mittens",
-      "Change My Mind",
-      "Hide the Pain Harold",
-      "Left Exit 12"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Left Exit 12 format: a car swerving violently off a highway exit at the last second.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "food",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme template fits this caption best? \"When you and your friend wear the same shirt to class:\"",
-    "options": [
-      "One Does Not Simply",
-      "This Is Fine",
-      "Distracted Boyfriend",
-      "Spider-Man Pointing"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Spider-Man Pointing format: two Spider-Men pointing at each other in confusion.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "ai",
-    "language": "en",
-    "difficulty": "hard",
-    "question_text": "Which meme template fits this caption best? \"Me waiting for the exam results, sitting in the corner:\"",
-    "options": [
-      "Wojak",
-      "Bernie Mittens",
-      "Grumpy Cat",
-      "Roll Safe"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Bernie Mittens format: a senator sitting bundled up in a winter coat and handmade mittens at an inauguration.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "pakistani",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "اس کیپشن کے لیے کون سا میم ٹیمپلیٹ سب سے بہتر ہے؟ \"Me: I will save money this month. Also me: sees a 50% off sale.\"",
-    "options": [
-      "Is This a Pigeon?",
-      "Panik Kalm Panik",
-      "Distracted Boyfriend",
-      "Drake Hotline Bling"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Distracted Boyfriend format: a man walking with his girlfriend turns to look at another woman while his girlfriend glares at him.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "indian",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "اس کیپشن کے لیے کون سا میم ٹیمپلیٹ سب سے بہتر ہے؟ \"Button 1: Sleep early. Button 2: One more video.\"",
-    "options": [
-      "Left Exit 12",
-      "Doge",
-      "Two Buttons",
-      "This Is Fine"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Two Buttons format: a sweating man hesitating between two red buttons, unable to choose.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "international",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Is caption ke liye kaun sa meme template sab se behtar hai? \"Much study. Very tired. Such exam. Wow.\"",
-    "options": [
-      "Pawri Ho Rahi Hai",
-      "Doge",
-      "Coffin Dance",
-      "One Does Not Simply"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Doge format: a Shiba Inu dog surrounded by short phrases in broken English and Comic Sans.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-template",
-    "question_type": "mcq",
-    "category": "classic",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Is caption ke liye kaun sa meme template sab se behtar hai? \"Me pointing at a WhatsApp forward: 'Is this real news?'\"",
-    "options": [
-      "Success Kid",
-      "Bernie Mittens",
-      "Is This a Pigeon?",
-      "Distracted Boyfriend"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Is This a Pigeon? format: an anime character pointing at a butterfly and asking if it is a pigeon.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "international",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme does this emoji sequence describe? 🕷️👉🕷️",
-    "options": [
-      "Drake Hotline Bling",
-      "Spider-Man Pointing",
-      "Hide the Pain Harold",
-      "Coffin Dance"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Spider-Man Pointing format: two Spider-Men pointing at each other in confusion.",
-    "points": 100,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "classic",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme does this emoji sequence describe? 🧤🥶🪑",
-    "options": [
-      "Pepe the Frog",
-      "Distracted Boyfriend",
-      "Left Exit 12",
-      "Bernie Mittens"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Bernie Mittens format: a senator sitting bundled up in a winter coat and handmade mittens at an inauguration.",
-    "points": 100,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "trending",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme does this emoji sequence describe? 🚶‍♂️👀💃😡",
-    "options": [
-      "Batman Slapping Robin",
-      "Distracted Boyfriend",
-      "Bernie Mittens",
-      "Drake Hotline Bling"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Distracted Boyfriend format: a man walking with his girlfriend turns to look at another woman while his girlfriend glares at him.",
-    "points": 100,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "animal",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme does this emoji sequence describe? 😰🔴🔴",
-    "options": [
-      "Two Buttons",
-      "Confused Math Lady",
-      "Gigachad",
-      "Expanding Brain"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Two Buttons format: a sweating man hesitating between two red buttons, unable to choose.",
-    "points": 100,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "gaming",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme does this emoji sequence describe? 🐕💬✨",
-    "options": [
-      "Distracted Boyfriend",
-      "Doge",
-      "Nyan Cat",
-      "Bernie Mittens"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Doge format: a Shiba Inu dog surrounded by short phrases in broken English and Comic Sans.",
-    "points": 100,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "sports",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme does this emoji sequence describe? 🦋🤔🐦",
-    "options": [
-      "Distracted Boyfriend",
-      "Hide the Pain Harold",
-      "Is This a Pigeon?",
-      "Woman Yelling at a Cat"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Is This a Pigeon? format: an anime character pointing at a butterfly and asking if it is a pigeon.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "school-college",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme does this emoji sequence describe? 😱😌😱",
-    "options": [
-      "Always Has Been",
-      "Woman Yelling at a Cat",
-      "Gigachad",
-      "Panik Kalm Panik"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Panik Kalm Panik format: three panels showing panic, then calm, then panic again.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "office-life",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme does this emoji sequence describe? 🙂😖📸",
-    "options": [
-      "Roll Safe",
-      "Coffin Dance",
-      "Doge",
-      "Hide the Pain Harold"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Hide the Pain Harold format: a smiling older man whose eyes show he is hiding pain.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "food",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme does this emoji sequence describe? 💪😎🔥",
-    "options": [
-      "Pawri Ho Rahi Hai",
-      "Expanding Brain",
-      "Gigachad",
-      "Bernie Mittens"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Gigachad format: an ultra-muscular man with a chiselled jaw staring confidently at the camera.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "ai",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme does this emoji sequence describe? 🙅‍♂️⬆️ 👍⬇️",
-    "options": [
-      "Mocking SpongeBob",
-      "Drake Hotline Bling",
-      "Pawri Ho Rahi Hai",
-      "Is This a Pigeon?"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Drake Hotline Bling format: a singer in an orange jacket rejecting something in the top panel and approving something else in the bottom panel.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "pakistani",
-    "language": "en",
-    "difficulty": "hard",
-    "question_text": "Which meme does this emoji sequence describe? 🧠✨🌌",
-    "options": [
-      "Pawri Ho Rahi Hai",
-      "This Is Fine",
-      "Expanding Brain",
-      "One Does Not Simply"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Expanding Brain format: a series of images showing a brain glowing brighter as an idea gets stranger.",
-    "points": 300,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "indian",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "یہ ایموجی ترتیب کس میم کو ظاہر کرتی ہے؟ 👶✊🏖️",
-    "options": [
-      "Gigachad",
-      "Success Kid",
-      "Mocking SpongeBob",
-      "Bernie Mittens"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Success Kid format: a toddler at the beach pumping his fist with a determined look.",
-    "points": 300,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "international",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "یہ ایموجی ترتیب کس میم کو ظاہر کرتی ہے؟ 🪧☕😎",
-    "options": [
-      "One Does Not Simply",
-      "Change My Mind",
-      "Panik Kalm Panik",
-      "Two Buttons"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Change My Mind format: a man sitting at a table in the street with a sign inviting people to change his mind.",
-    "points": 300,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "classic",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Ye emoji sequence kis meme ko zahir karti hai? 🧑‍🚀🔫🌍",
-    "options": [
-      "Always Has Been",
-      "Rickroll",
-      "Spider-Man Pointing",
-      "Drake Hotline Bling"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Always Has Been format: two astronauts in space, one saying 'Oh yeah, it's all...' before the other points a gun.",
-    "points": 300,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "emoji-meme",
-    "question_type": "emoji",
-    "category": "trending",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Ye emoji sequence kis meme ko zahir karti hai? 🧙‍♂️🚶‍♂️🔥",
-    "options": [
-      "Pepe the Frog",
-      "One Does Not Simply",
-      "Panik Kalm Panik",
-      "Change My Mind"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the One Does Not Simply format: a bearded man from a fantasy film warning that something is not simple.",
-    "points": 300,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "classic",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Only a small cropped part of the image is visible: an orange jacket and a hand held up in refusal. Which meme is it from?",
-    "options": [
-      "Change My Mind",
-      "This Is Fine",
-      "Mocking SpongeBob",
-      "Drake Hotline Bling"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Drake Hotline Bling format: a singer in an orange jacket rejecting something in the top panel and approving something else in the bottom panel.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "trending",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Only a small cropped part of the image is visible: a brain glowing brighter and brighter across four panels. Which meme is it from?",
-    "options": [
-      "Confused Math Lady",
-      "Expanding Brain",
-      "Hide the Pain Harold",
-      "Change My Mind"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Expanding Brain format: a series of images showing a brain glowing brighter as an idea gets stranger.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Only a small cropped part of the image is visible: a toddler's clenched fist at the beach. Which meme is it from?",
-    "options": [
-      "Doge",
-      "Batman Slapping Robin",
-      "Success Kid",
-      "Mocking SpongeBob"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Success Kid format: a toddler at the beach pumping his fist with a determined look.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Only a small cropped part of the image is visible: a handwritten sign on a folding table. Which meme is it from?",
-    "options": [
-      "Change My Mind",
-      "Batman Slapping Robin",
-      "Hide the Pain Harold",
-      "Gigachad"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Change My Mind format: a man sitting at a table in the street with a sign inviting people to change his mind.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Only a small cropped part of the image is visible: an astronaut pointing a gun at another astronaut. Which meme is it from?",
-    "options": [
-      "One Does Not Simply",
-      "Confused Math Lady",
-      "Doge",
-      "Always Has Been"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Always Has Been format: two astronauts in space, one saying 'Oh yeah, it's all...' before the other points a gun.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "school-college",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Only a small cropped part of the image is visible: a bearded man leaning forward to warn the council. Which meme is it from?",
-    "options": [
-      "One Does Not Simply",
-      "Drake Hotline Bling",
-      "Batman Slapping Robin",
-      "Rickroll"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the One Does Not Simply format: a bearded man from a fantasy film warning that something is not simple.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "office-life",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Only a small cropped part of the image is visible: a green frog's smug sideways glance. Which meme is it from?",
-    "options": [
-      "One Does Not Simply",
-      "Confused Math Lady",
-      "Nyan Cat",
-      "Pepe the Frog"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Pepe the Frog format: a green cartoon frog with many expressions, from smug to sad.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "food",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Only a small cropped part of the image is visible: a confused-looking cat sitting at a dinner table. Which meme is it from?",
-    "options": [
-      "Panik Kalm Panik",
-      "Woman Yelling at a Cat",
-      "Roll Safe",
-      "Always Has Been"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Woman Yelling at a Cat format: a woman shouting at a dinner table while a cat sits calmly in front of a plate of food.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "ai",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Only a small cropped part of the image is visible: a coffee cup held by a dog in a burning room. Which meme is it from?",
-    "options": [
-      "One Does Not Simply",
-      "This Is Fine",
-      "Distracted Boyfriend",
-      "Is This a Pigeon?"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the This Is Fine format: a dog calmly sipping coffee in a room that is on fire.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "pakistani",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Only a small cropped part of the image is visible: a wide-open mouth on a yellow cartoon face. Which meme is it from?",
-    "options": [
-      "Left Exit 12",
-      "Pepe the Frog",
-      "Hide the Pain Harold",
-      "Surprised Pikachu"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Surprised Pikachu format: a yellow electric mouse character with its mouth wide open in shock.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "indian",
-    "language": "en",
-    "difficulty": "hard",
-    "question_text": "Only a small cropped part of the image is visible: a car swerving across lanes towards an exit ramp. Which meme is it from?",
-    "options": [
-      "Mocking SpongeBob",
-      "Left Exit 12",
-      "Panik Kalm Panik",
-      "Gigachad"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Left Exit 12 format: a car swerving violently off a highway exit at the last second.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "international",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "تصویر کا صرف ایک چھوٹا سا حصہ نظر آ رہا ہے: two identical heroes pointing at each other — یہ کس میم سے ہے؟",
-    "options": [
-      "Mocking SpongeBob",
-      "Spider-Man Pointing",
-      "Grumpy Cat",
-      "Success Kid"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Spider-Man Pointing format: two Spider-Men pointing at each other in confusion.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "classic",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "تصویر کا صرف ایک چھوٹا سا حصہ نظر آ رہا ہے: a pair of handmade patterned mittens — یہ کس میم سے ہے؟",
-    "options": [
-      "Doge",
-      "Surprised Pikachu",
-      "Bernie Mittens",
-      "Nyan Cat"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Bernie Mittens format: a senator sitting bundled up in a winter coat and handmade mittens at an inauguration.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "trending",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Tasveer ka sirf ek chhota sa hissa nazar aa raha hai: a woman's angry glare and a man glancing sideways — ye kis meme se hai?",
-    "options": [
-      "Roll Safe",
-      "Distracted Boyfriend",
-      "Wojak",
-      "Rickroll"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Distracted Boyfriend format: a man walking with his girlfriend turns to look at another woman while his girlfriend glares at him.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "hidden-meme",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Tasveer ka sirf ek chhota sa hissa nazar aa raha hai: two big red buttons and a sweating face — ye kis meme se hai?",
-    "options": [
-      "Gigachad",
-      "Two Buttons",
-      "Roll Safe",
-      "Expanding Brain"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Two Buttons format: a sweating man hesitating between two red buttons, unable to choose.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "trending",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Complete the caption: \"Never studied all semester. Failed the exam. Me:\" — what comes next?",
-    "options": [
-      "acts shocked at the result",
-      "smiles while suffering inside",
-      "stares sadly at the blank screen",
-      "points at each other in shock"
-    ],
-    "correct_index": 0,
-    "explanation": "The fitting ending is 'acts shocked at the result' — it matches the Surprised Pikachu setup.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Complete the caption: \"Me: going to sleep. My brain: remember that embarrassing thing from 2015.\" — what comes next?",
-    "options": [
-      "takes the exit into overthinking",
-      "learns the whole syllabus in one night",
-      "stares sadly at the blank screen",
-      "points at each other in shock"
-    ],
-    "correct_index": 0,
-    "explanation": "The fitting ending is 'takes the exit into overthinking' — it matches the Left Exit 12 setup.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Complete the caption: \"When you and your friend wear the same shirt to class:\" — what comes next?",
-    "options": [
-      "reveals the shocking truth",
-      "smiles while suffering inside",
-      "demands a full meal at 2 AM",
-      "points at each other in shock"
-    ],
-    "correct_index": 3,
-    "explanation": "The fitting ending is 'points at each other in shock' — it matches the Spider-Man Pointing setup.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Complete the caption: \"Me waiting for the exam results, sitting in the corner:\" — what comes next?",
-    "options": [
-      "stares sadly at the blank screen",
-      "passes without even studying",
-      "learns the whole syllabus in one night",
-      "sits quietly, bundled up, unbothered"
-    ],
-    "correct_index": 3,
-    "explanation": "The fitting ending is 'sits quietly, bundled up, unbothered' — it matches the Bernie Mittens setup.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "school-college",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Complete the caption: \"Me: I will save money this month. Also me: sees a 50% off sale.\" — what comes next?",
-    "options": [
-      "panics all over again",
-      "stares sadly at the blank screen",
-      "tries anyway and fails",
-      "buys three things I do not need"
-    ],
-    "correct_index": 3,
-    "explanation": "The fitting ending is 'buys three things I do not need' — it matches the Distracted Boyfriend setup.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "office-life",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Complete the caption: \"Button 1: Sleep early. Button 2: One more video.\" — what comes next?",
-    "options": [
-      "acts shocked at the result",
-      "says 'this is fine' while everything burns",
-      "watches videos until 4 AM",
-      "learns the whole syllabus in one night"
-    ],
-    "correct_index": 2,
-    "explanation": "The fitting ending is 'watches videos until 4 AM' — it matches the Two Buttons setup.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "food",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Complete the caption: \"Much study. Very tired. Such exam. Wow.\" — what comes next?",
-    "options": [
-      "takes the exit into overthinking",
-      "naps instead of revising",
-      "acts shocked at the result",
-      "sits quietly, bundled up, unbothered"
-    ],
-    "correct_index": 1,
-    "explanation": "The fitting ending is 'naps instead of revising' — it matches the Doge setup.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "ai",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Complete the caption: \"Me pointing at a WhatsApp forward: 'Is this real news?'\" — what comes next?",
-    "options": [
-      "acts shocked at the result",
-      "believes every forwarded message",
-      "learns the whole syllabus in one night",
-      "says 'this is fine' while everything burns"
-    ],
-    "correct_index": 1,
-    "explanation": "The fitting ending is 'believes every forwarded message' — it matches the Is This a Pigeon? setup.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "pakistani",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Complete the caption: \"Exam tomorrow. Panik. Remember it is open book. Kalm. It is not open book. Panik.\" — what comes next?",
-    "options": [
-      "sits quietly, bundled up, unbothered",
-      "acts shocked at the result",
-      "panics all over again",
-      "watches videos until 4 AM"
-    ],
-    "correct_index": 2,
-    "explanation": "The fitting ending is 'panics all over again' — it matches the Panik Kalm Panik setup.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "indian",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Complete the caption: \"When the teacher says 'this will be on the test' and you were not listening:\" — what comes next?",
-    "options": [
-      "does everything perfectly, effortlessly",
-      "points at each other in shock",
-      "smiles while suffering inside",
-      "buys three things I do not need"
-    ],
-    "correct_index": 2,
-    "explanation": "The fitting ending is 'smiles while suffering inside' — it matches the Hide the Pain Harold setup.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "international",
-    "language": "en",
-    "difficulty": "hard",
-    "question_text": "Complete the caption: \"Wakes up at 5 AM, studies, exercises, and never complains:\" — what comes next?",
-    "options": [
-      "learns the whole syllabus in one night",
-      "does everything perfectly, effortlessly",
-      "tries anyway and fails",
-      "acts shocked at the result"
-    ],
-    "correct_index": 1,
-    "explanation": "The fitting ending is 'does everything perfectly, effortlessly' — it matches the Gigachad setup.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "classic",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "کیپشن مکمل کریں: \"Sleeping 8 hours: no. One more episode at 3 AM: yes.\" — آگے کیا آتا ہے؟",
-    "options": [
-      "reveals the shocking truth",
-      "stays up all night watching videos",
-      "says 'this is fine' while everything burns",
-      "demands a full meal at 2 AM"
-    ],
-    "correct_index": 1,
-    "explanation": "The fitting ending is 'stays up all night watching videos' — it matches the Drake Hotline Bling setup.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "trending",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "کیپشن مکمل کریں: \"Normal idea: study daily. Galaxy brain idea: study the night before the exam.\" — آگے کیا آتا ہے؟",
-    "options": [
-      "naps instead of revising",
-      "defends biryani with full confidence",
-      "passes without even studying",
-      "learns the whole syllabus in one night"
-    ],
-    "correct_index": 3,
-    "explanation": "The fitting ending is 'learns the whole syllabus in one night' — it matches the Expanding Brain setup.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Caption mukammal karein: \"Guessed the answer on the exam. It was correct.\" — aage kya aata hai?",
-    "options": [
-      "passes without even studying",
-      "smiles while suffering inside",
-      "stays up all night watching videos",
-      "panics all over again"
-    ],
-    "correct_index": 0,
-    "explanation": "The fitting ending is 'passes without even studying' — it matches the Success Kid setup.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "complete-the-caption",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Caption mukammal karein: \"Biryani is the best food in the world. Change my mind.\" — aage kya aata hai?",
-    "options": [
-      "reveals the shocking truth",
-      "learns the whole syllabus in one night",
-      "defends biryani with full confidence",
-      "says 'this is fine' while everything burns"
-    ],
-    "correct_index": 2,
-    "explanation": "The fitting ending is 'defends biryani with full confidence' — it matches the Change My Mind setup.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "You hear this sound clue: a polite laugh over sad background music. Which meme is it from?",
-    "options": [
-      "Left Exit 12",
-      "Hide the Pain Harold",
-      "Success Kid",
-      "Nyan Cat"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Hide the Pain Harold format: a smiling older man whose eyes show he is hiding pain.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "You hear this sound clue: a deep, echoing voice saying 'yes' over a phonk beat. Which meme is it from?",
-    "options": [
-      "Pepe the Frog",
-      "Gigachad",
-      "Is This a Pigeon?",
-      "Mocking SpongeBob"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Gigachad format: an ultra-muscular man with a chiselled jaw staring confidently at the camera.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "You hear this sound clue: the opening notes of a smooth R&B track about calling someone on the phone. Which meme is it from?",
-    "options": [
-      "Is This a Pigeon?",
-      "Mocking SpongeBob",
-      "Wojak",
-      "Drake Hotline Bling"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Drake Hotline Bling format: a singer in an orange jacket rejecting something in the top panel and approving something else in the bottom panel.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "school-college",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "You hear this sound clue: a rising sci-fi shimmer as an idea gets bigger. Which meme is it from?",
-    "options": [
-      "Expanding Brain",
-      "Coffin Dance",
-      "Doge",
-      "Batman Slapping Robin"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Expanding Brain format: a series of images showing a brain glowing brighter as an idea gets stranger.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "office-life",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "You hear this sound clue: a triumphant little fanfare. Which meme is it from?",
-    "options": [
-      "Left Exit 12",
-      "Success Kid",
-      "Is This a Pigeon?",
-      "Pawri Ho Rahi Hai"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Success Kid format: a toddler at the beach pumping his fist with a determined look.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "food",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "You hear this sound clue: a calm, confident voice saying 'change my mind'. Which meme is it from?",
-    "options": [
-      "Change My Mind",
-      "Drake Hotline Bling",
-      "Doge",
-      "Hide the Pain Harold"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Change My Mind format: a man sitting at a table in the street with a sign inviting people to change his mind.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "ai",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "You hear this sound clue: a dramatic space-movie sting with a gun cocking. Which meme is it from?",
-    "options": [
-      "Roll Safe",
-      "Coffin Dance",
-      "Always Has Been",
-      "This Is Fine"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Always Has Been format: two astronauts in space, one saying 'Oh yeah, it's all...' before the other points a gun.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "pakistani",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "You hear this sound clue: a deep, dramatic voice saying 'one does not simply'. Which meme is it from?",
-    "options": [
-      "Pepe the Frog",
-      "One Does Not Simply",
-      "Expanding Brain",
-      "Left Exit 12"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the One Does Not Simply format: a bearded man from a fantasy film warning that something is not simple.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "indian",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "You hear this sound clue: a frog croak mixed with a sad trombone. Which meme is it from?",
-    "options": [
-      "This Is Fine",
-      "Distracted Boyfriend",
-      "Pepe the Frog",
-      "Gigachad"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Pepe the Frog format: a green cartoon frog with many expressions, from smug to sad.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "international",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "You hear this sound clue: a woman's loud voice followed by a calm, unbothered meow. Which meme is it from?",
-    "options": [
-      "Woman Yelling at a Cat",
-      "Confused Math Lady",
-      "Left Exit 12",
-      "Gigachad"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Woman Yelling at a Cat format: a woman shouting at a dinner table while a cat sits calmly in front of a plate of food.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "classic",
-    "language": "en",
-    "difficulty": "hard",
-    "question_text": "You hear this sound clue: calm sipping sounds over crackling fire. Which meme is it from?",
-    "options": [
-      "Hide the Pain Harold",
-      "This Is Fine",
-      "Distracted Boyfriend",
-      "Change My Mind"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the This Is Fine format: a dog calmly sipping coffee in a room that is on fire.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "trending",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "آپ کو یہ آواز سنائی دیتی ہے: a high-pitched gasp of shock — یہ کس میم سے ہے؟",
-    "options": [
-      "Gigachad",
-      "Surprised Pikachu",
-      "Doge",
-      "Roll Safe"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Surprised Pikachu format: a yellow electric mouse character with its mouth wide open in shock.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "آپ کو یہ آواز سنائی دیتی ہے: tyres screeching as a car swerves — یہ کس میم سے ہے؟",
-    "options": [
-      "Mocking SpongeBob",
-      "Rickroll",
-      "Woman Yelling at a Cat",
-      "Left Exit 12"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Left Exit 12 format: a car swerving violently off a highway exit at the last second.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Aap ko ye awaaz sunai deti hai: a cartoon 'boing' as two identical people meet — ye kis meme se hai?",
-    "options": [
-      "Spider-Man Pointing",
-      "Surprised Pikachu",
-      "Bernie Mittens",
-      "Nyan Cat"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Spider-Man Pointing format: two Spider-Men pointing at each other in confusion.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-meme-sound",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Aap ko ye awaaz sunai deti hai: cold wind blowing while someone sits quietly — ye kis meme se hai?",
-    "options": [
-      "This Is Fine",
-      "Bernie Mittens",
-      "Panik Kalm Panik",
-      "Success Kid"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Bernie Mittens format: a senator sitting bundled up in a winter coat and handmade mittens at an inauguration.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "A short viral video shows a woman shouting at a dinner table while a cat stares blankly. Which viral video meme is this?",
-    "options": [
-      "Is This a Pigeon?",
-      "Woman Yelling at a Cat",
-      "Batman Slapping Robin",
-      "Doge"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Woman Yelling at a Cat format: a woman shouting at a dinner table while a cat sits calmly in front of a plate of food.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "A short viral video shows a cartoon dog drinking coffee as flames spread around the room. Which viral video meme is this?",
-    "options": [
-      "Batman Slapping Robin",
-      "Gigachad",
-      "This Is Fine",
-      "Left Exit 12"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the This Is Fine format: a dog calmly sipping coffee in a room that is on fire.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "school-college",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "A short viral video shows a yellow character's face freezing in shock. Which viral video meme is this?",
-    "options": [
-      "Two Buttons",
-      "Coffin Dance",
-      "This Is Fine",
-      "Surprised Pikachu"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Surprised Pikachu format: a yellow electric mouse character with its mouth wide open in shock.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "office-life",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "A short viral video shows a car suddenly swerving off the highway. Which viral video meme is this?",
-    "options": [
-      "Pepe the Frog",
-      "Is This a Pigeon?",
-      "Left Exit 12",
-      "Mocking SpongeBob"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Left Exit 12 format: a car swerving violently off a highway exit at the last second.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "food",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "A short viral video shows two Spider-Men spotting each other and pointing. Which viral video meme is this?",
-    "options": [
-      "Spider-Man Pointing",
-      "Batman Slapping Robin",
-      "Bernie Mittens",
-      "Surprised Pikachu"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Spider-Man Pointing format: two Spider-Men pointing at each other in confusion.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "ai",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "A short viral video shows a man sitting alone in a folding chair, bundled against the cold. Which viral video meme is this?",
-    "options": [
-      "Doge",
-      "Is This a Pigeon?",
-      "Bernie Mittens",
-      "Always Has Been"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Bernie Mittens format: a senator sitting bundled up in a winter coat and handmade mittens at an inauguration.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "pakistani",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "A short viral video shows a man walking with his girlfriend who suddenly turns to stare at a passer-by. Which viral video meme is this?",
-    "options": [
-      "Always Has Been",
-      "Drake Hotline Bling",
-      "Distracted Boyfriend",
-      "Woman Yelling at a Cat"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Distracted Boyfriend format: a man walking with his girlfriend turns to look at another woman while his girlfriend glares at him.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "indian",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "A short viral video shows a man sweating as he hovers his hand over two buttons. Which viral video meme is this?",
-    "options": [
-      "Two Buttons",
-      "Pepe the Frog",
-      "Panik Kalm Panik",
-      "Change My Mind"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Two Buttons format: a sweating man hesitating between two red buttons, unable to choose.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "international",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "A short viral video shows a Shiba Inu tilting its head while funny words pop up. Which viral video meme is this?",
-    "options": [
-      "Surprised Pikachu",
-      "Doge",
-      "Panik Kalm Panik",
-      "One Does Not Simply"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Doge format: a Shiba Inu dog surrounded by short phrases in broken English and Comic Sans.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "classic",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "A short viral video shows an anime character staring at a butterfly and misnaming it. Which viral video meme is this?",
-    "options": [
-      "Is This a Pigeon?",
-      "Gigachad",
-      "Rickroll",
-      "Pepe the Frog"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Is This a Pigeon? format: an anime character pointing at a butterfly and asking if it is a pigeon.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "trending",
-    "language": "en",
-    "difficulty": "hard",
-    "question_text": "A short viral video shows a face switching from panic to calm and back to panic. Which viral video meme is this?",
-    "options": [
-      "Doge",
-      "Mocking SpongeBob",
-      "Panik Kalm Panik",
-      "Change My Mind"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Panik Kalm Panik format: three panels showing panic, then calm, then panic again.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "ایک مختصر وائرل ویڈیو میں دکھایا گیا ہے: a man smiling for a photo while clearly uncomfortable — یہ کون سی وائرل ویڈیو میم ہے؟",
-    "options": [
-      "Hide the Pain Harold",
-      "Surprised Pikachu",
-      "Success Kid",
-      "Panik Kalm Panik"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Hide the Pain Harold format: a smiling older man whose eyes show he is hiding pain.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "ایک مختصر وائرل ویڈیو میں دکھایا گیا ہے: a muscular man walking in slow motion with dramatic music — یہ کون سی وائرل ویڈیو میم ہے؟",
-    "options": [
-      "Bernie Mittens",
-      "Gigachad",
-      "Coffin Dance",
-      "Rickroll"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Gigachad format: an ultra-muscular man with a chiselled jaw staring confidently at the camera.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Ek mukhtasar viral video mein dikhaya gaya hai: a singer dancing in a colourful box-shaped room — ye kaun si viral video meme hai?",
-    "options": [
-      "Drake Hotline Bling",
-      "Doge",
-      "Roll Safe",
-      "Pepe the Frog"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Drake Hotline Bling format: a singer in an orange jacket rejecting something in the top panel and approving something else in the bottom panel.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-video",
-    "question_type": "mcq",
-    "category": "school-college",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Ek mukhtasar viral video mein dikhaya gaya hai: a brain lighting up in stages from dull to glowing — ye kaun si viral video meme hai?",
-    "options": [
-      "Gigachad",
-      "Expanding Brain",
-      "Mocking SpongeBob",
-      "Distracted Boyfriend"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Expanding Brain format: a series of images showing a brain glowing brighter as an idea gets stranger.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme character is this? the confused anime android pointing at a butterfly",
-    "options": [
-      "Drake Hotline Bling",
-      "Is This a Pigeon?",
-      "Pepe the Frog",
-      "Left Exit 12"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Is This a Pigeon? format: an anime character pointing at a butterfly and asking if it is a pigeon.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "school-college",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme character is this? the panicking man in the three-panel comic",
-    "options": [
-      "Two Buttons",
-      "Panik Kalm Panik",
-      "Change My Mind",
-      "Confused Math Lady"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Panik Kalm Panik format: three panels showing panic, then calm, then panic again.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "office-life",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme character is this? the smiling older man hiding his discomfort",
-    "options": [
-      "Wojak",
-      "Gigachad",
-      "Bernie Mittens",
-      "Hide the Pain Harold"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Hide the Pain Harold format: a smiling older man whose eyes show he is hiding pain.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "food",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme character is this? the ultra-confident muscular man",
-    "options": [
-      "Two Buttons",
-      "Roll Safe",
-      "Gigachad",
-      "Confused Math Lady"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Gigachad format: an ultra-muscular man with a chiselled jaw staring confidently at the camera.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "ai",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Which meme character is this? the singer in the orange jacket pointing approvingly",
-    "options": [
-      "Expanding Brain",
-      "Grumpy Cat",
-      "Drake Hotline Bling",
-      "This Is Fine"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Drake Hotline Bling format: a singer in an orange jacket rejecting something in the top panel and approving something else in the bottom panel.",
-    "points": 100,
-    "time_limit_sec": 30
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "pakistani",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme character is this? the glowing galaxy brain itself",
-    "options": [
-      "Spider-Man Pointing",
-      "Bernie Mittens",
-      "Is This a Pigeon?",
-      "Expanding Brain"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Expanding Brain format: a series of images showing a brain glowing brighter as an idea gets stranger.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "indian",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme character is this? the determined toddler at the beach",
-    "options": [
-      "Panik Kalm Panik",
-      "Nyan Cat",
-      "Success Kid",
-      "Distracted Boyfriend"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Success Kid format: a toddler at the beach pumping his fist with a determined look.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "international",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme character is this? the man at the table with the sign",
-    "options": [
-      "Grumpy Cat",
-      "Change My Mind",
-      "Panik Kalm Panik",
-      "Gigachad"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Change My Mind format: a man sitting at a table in the street with a sign inviting people to change his mind.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "classic",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme character is this? the astronaut who says 'always has been'",
-    "options": [
-      "Always Has Been",
-      "Coffin Dance",
-      "Batman Slapping Robin",
-      "Surprised Pikachu"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Always Has Been format: two astronauts in space, one saying 'Oh yeah, it's all...' before the other points a gun.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "trending",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Which meme character is this? the bearded man warning the council",
-    "options": [
-      "One Does Not Simply",
-      "Change My Mind",
-      "Always Has Been",
-      "Wojak"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the One Does Not Simply format: a bearded man from a fantasy film warning that something is not simple.",
-    "points": 200,
-    "time_limit_sec": 25
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "en",
-    "difficulty": "hard",
-    "question_text": "Which meme character is this? the green frog with the smug expression",
-    "options": [
-      "Pepe the Frog",
-      "Grumpy Cat",
-      "Nyan Cat",
-      "Two Buttons"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Pepe the Frog format: a green cartoon frog with many expressions, from smug to sad.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "یہ میم کا کون سا کردار ہے؟ the unimpressed cat sitting at the dinner table",
-    "options": [
-      "Mocking SpongeBob",
-      "Woman Yelling at a Cat",
-      "Wojak",
-      "Panik Kalm Panik"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Woman Yelling at a Cat format: a woman shouting at a dinner table while a cat sits calmly in front of a plate of food.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "یہ میم کا کون سا کردار ہے؟ the calm dog drinking coffee in a fire",
-    "options": [
-      "Grumpy Cat",
-      "This Is Fine",
-      "Surprised Pikachu",
-      "Hide the Pain Harold"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the This Is Fine format: a dog calmly sipping coffee in a room that is on fire.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "school-college",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Ye meme ka kaun sa character hai? the yellow electric mouse with the shocked face",
-    "options": [
-      "Nyan Cat",
-      "Surprised Pikachu",
-      "Drake Hotline Bling",
-      "Rickroll"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Surprised Pikachu format: a yellow electric mouse character with its mouth wide open in shock.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "guess-the-character",
-    "question_type": "mcq",
-    "category": "office-life",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Ye meme ka kaun sa character hai? the driver yanking the wheel towards the exit",
-    "options": [
-      "Drake Hotline Bling",
-      "Left Exit 12",
-      "Surprised Pikachu",
-      "Doge"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Left Exit 12 format: a car swerving violently off a highway exit at the last second.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "school-college",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "True or false? One Does Not Simply quotes Boromir from 'The Lord of the Rings: The Fellowship of the Ring'.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 0,
-    "explanation": "One Does Not Simply quotes Boromir from 'The Lord of the Rings: The Fellowship of the Ring'.",
-    "points": 100,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "office-life",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "True or false? Pepe the Frog was created by a video game company.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 1,
-    "explanation": "False. Pepe the Frog was created by artist Matt Furie in the comic 'Boy's Club'.",
-    "points": 100,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "food",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "True or false? The cat in Woman Yelling at a Cat is named Smudge, and the photo was taken at a dinner table.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 0,
-    "explanation": "The cat in Woman Yelling at a Cat is named Smudge, and the photo was taken at a dinner table.",
-    "points": 100,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "ai",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "True or false? This Is Fine was originally a scene from a TV cartoon.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 1,
-    "explanation": "False. This Is Fine comes from a webcomic called 'On Fire' by KC Green.",
-    "points": 100,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "pakistani",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "True or false? Surprised Pikachu is a reaction image of Pikachu from the Pokémon cartoon.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 0,
-    "explanation": "Surprised Pikachu is a reaction image of Pikachu from the Pokémon cartoon.",
-    "points": 100,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "indian",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "True or false? Left Exit 12 was filmed during a real police chase.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 1,
-    "explanation": "False. Left Exit 12 is a format where the car swerves towards a labelled exit at the last moment.",
-    "points": 200,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "international",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "True or false? Spider-Man Pointing comes from a 1960s Spider-Man cartoon where two Spider-Men meet.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 0,
-    "explanation": "Spider-Man Pointing comes from a 1960s Spider-Man cartoon where two Spider-Men meet.",
-    "points": 200,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "classic",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "True or false? Bernie Mittens was photographed at a ski resort.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 1,
-    "explanation": "False. The Bernie Mittens photo was taken at the 2021 US presidential inauguration, and the mittens were handmade by a teacher.",
-    "points": 200,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "trending",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "True or false? The Distracted Boyfriend photo was originally a stock photo from a photoshoot in Spain.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 0,
-    "explanation": "The Distracted Boyfriend photo was originally a stock photo from a photoshoot in Spain.",
-    "points": 200,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "animal",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "True or false? The Two Buttons meme was drawn by a famous film director.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 1,
-    "explanation": "False. The Two Buttons format comes from a comic about a man choosing between two hard options.",
-    "points": 200,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "gaming",
-    "language": "en",
-    "difficulty": "hard",
-    "question_text": "True or false? Doge is a Shiba Inu named Kabosu, and the meme uses broken-English phrases like 'such wow'.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 0,
-    "explanation": "Doge is a Shiba Inu named Kabosu, and the meme uses broken-English phrases like 'such wow'.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "sports",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "صحیح یا غلط؟ The character in Is This a Pigeon is a real scientist.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 1,
-    "explanation": "False. Is This a Pigeon comes from the anime 'The Brave Fighter of Sun Fighbird'.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "school-college",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "صحیح یا غلط؟ Panik Kalm Panik is a three-panel format that repeats the panic-calm-panic pattern.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 0,
-    "explanation": "Panik Kalm Panik is a three-panel format that repeats the panic-calm-panic pattern.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "office-life",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Sahi ya ghalat? Hide the Pain Harold is a retired school teacher from the photo's story.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 1,
-    "explanation": "False. Hide the Pain Harold is a stock-photo model whose real name is András Arató.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "true-or-false",
-    "question_type": "true_false",
-    "category": "food",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Sahi ya ghalat? Gigachad is an edited photo of model Ernest Khalimov, known for the 'GigaChad' meme.",
-    "options": [
-      "True",
-      "False",
-      "Partly true",
-      "Cannot be determined"
-    ],
-    "correct_index": 0,
-    "explanation": "Gigachad is an edited photo of model Ernest Khalimov, known for the 'GigaChad' meme.",
-    "points": 300,
-    "time_limit_sec": 20
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "office-life",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Quick! a sweating man hesitating between two red buttons, unable to choose — which meme is it?",
-    "options": [
-      "Panik Kalm Panik",
-      "Grumpy Cat",
-      "Left Exit 12",
-      "Two Buttons"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Two Buttons format: a sweating man hesitating between two red buttons, unable to choose.",
-    "points": 100,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "food",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Quick! a Shiba Inu dog surrounded by short phrases in broken English and Comic Sans — which meme is it?",
-    "options": [
-      "Is This a Pigeon?",
-      "Drake Hotline Bling",
-      "Change My Mind",
-      "Doge"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Doge format: a Shiba Inu dog surrounded by short phrases in broken English and Comic Sans.",
-    "points": 100,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "ai",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Quick! an anime character pointing at a butterfly and asking if it is a pigeon — which meme is it?",
-    "options": [
-      "Is This a Pigeon?",
-      "Mocking SpongeBob",
-      "Panik Kalm Panik",
-      "Surprised Pikachu"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Is This a Pigeon? format: an anime character pointing at a butterfly and asking if it is a pigeon.",
-    "points": 100,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "pakistani",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Quick! three panels showing panic, then calm, then panic again — which meme is it?",
-    "options": [
-      "Mocking SpongeBob",
-      "Pepe the Frog",
-      "Nyan Cat",
-      "Panik Kalm Panik"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Panik Kalm Panik format: three panels showing panic, then calm, then panic again.",
-    "points": 100,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "indian",
-    "language": "en",
-    "difficulty": "easy",
-    "question_text": "Quick! a smiling older man whose eyes show he is hiding pain — which meme is it?",
-    "options": [
-      "Rickroll",
-      "One Does Not Simply",
-      "Spider-Man Pointing",
-      "Hide the Pain Harold"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Hide the Pain Harold format: a smiling older man whose eyes show he is hiding pain.",
-    "points": 100,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "international",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Quick! an ultra-muscular man with a chiselled jaw staring confidently at the camera — which meme is it?",
-    "options": [
-      "Left Exit 12",
-      "Drake Hotline Bling",
-      "Gigachad",
-      "Spider-Man Pointing"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Gigachad format: an ultra-muscular man with a chiselled jaw staring confidently at the camera.",
-    "points": 200,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "classic",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Quick! a singer in an orange jacket rejecting something in the top panel and approving something else in the bottom panel — which meme is it?",
-    "options": [
-      "Two Buttons",
-      "Wojak",
-      "Drake Hotline Bling",
-      "Always Has Been"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the Drake Hotline Bling format: a singer in an orange jacket rejecting something in the top panel and approving something else in the bottom panel.",
-    "points": 200,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "trending",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Quick! a series of images showing a brain glowing brighter as an idea gets stranger — which meme is it?",
-    "options": [
-      "Left Exit 12",
-      "Rickroll",
-      "Wojak",
-      "Expanding Brain"
-    ],
-    "correct_index": 3,
-    "explanation": "This is the Expanding Brain format: a series of images showing a brain glowing brighter as an idea gets stranger.",
-    "points": 200,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "animal",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Quick! a toddler at the beach pumping his fist with a determined look — which meme is it?",
-    "options": [
-      "Success Kid",
-      "Hide the Pain Harold",
-      "Grumpy Cat",
-      "Spider-Man Pointing"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Success Kid format: a toddler at the beach pumping his fist with a determined look.",
-    "points": 200,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "gaming",
-    "language": "en",
-    "difficulty": "medium",
-    "question_text": "Quick! a man sitting at a table in the street with a sign inviting people to change his mind — which meme is it?",
-    "options": [
-      "Is This a Pigeon?",
-      "Change My Mind",
-      "Rickroll",
-      "Success Kid"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Change My Mind format: a man sitting at a table in the street with a sign inviting people to change his mind.",
-    "points": 200,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "sports",
-    "language": "en",
-    "difficulty": "hard",
-    "question_text": "Quick! two astronauts in space, one saying 'Oh yeah, it's all...' before the other points a gun — which meme is it?",
-    "options": [
-      "Success Kid",
-      "Always Has Been",
-      "Confused Math Lady",
-      "Two Buttons"
-    ],
-    "correct_index": 1,
-    "explanation": "This is the Always Has Been format: two astronauts in space, one saying 'Oh yeah, it's all...' before the other points a gun.",
-    "points": 300,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "school-college",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "جلدی بتائیں! a bearded man from a fantasy film warning that something is not simple — یہ کون سی میم ہے؟",
-    "options": [
-      "One Does Not Simply",
-      "Confused Math Lady",
-      "Gigachad",
-      "Batman Slapping Robin"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the One Does Not Simply format: a bearded man from a fantasy film warning that something is not simple.",
-    "points": 300,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "office-life",
-    "language": "ur",
-    "difficulty": "hard",
-    "question_text": "جلدی بتائیں! a green cartoon frog with many expressions, from smug to sad — یہ کون سی میم ہے؟",
-    "options": [
-      "Pepe the Frog",
-      "Batman Slapping Robin",
-      "Left Exit 12",
-      "Pawri Ho Rahi Hai"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Pepe the Frog format: a green cartoon frog with many expressions, from smug to sad.",
-    "points": 300,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "food",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Jaldi batayein! a woman shouting at a dinner table while a cat sits calmly in front of a plate of food — ye kaun si meme hai?",
-    "options": [
-      "Woman Yelling at a Cat",
-      "Rickroll",
-      "Panik Kalm Panik",
-      "Pawri Ho Rahi Hai"
-    ],
-    "correct_index": 0,
-    "explanation": "This is the Woman Yelling at a Cat format: a woman shouting at a dinner table while a cat sits calmly in front of a plate of food.",
-    "points": 300,
-    "time_limit_sec": 10
-  },
-  {
-    "game_mode": "speed-round",
-    "question_type": "mcq",
-    "category": "ai",
-    "language": "roman-ur",
-    "difficulty": "hard",
-    "question_text": "Jaldi batayein! a dog calmly sipping coffee in a room that is on fire — ye kaun si meme hai?",
-    "options": [
-      "Left Exit 12",
-      "One Does Not Simply",
-      "This Is Fine",
-      "Batman Slapping Robin"
-    ],
-    "correct_index": 2,
-    "explanation": "This is the This Is Fine format: a dog calmly sipping coffee in a room that is on fire.",
-    "points": 300,
-    "time_limit_sec": 10
-  }
+ {
+  "game_mode": "guess-the-meme",
+  "question_type": "mcq",
+  "category": "animal",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "A meme format shows a Shiba Inu dog surrounded by short phrases in broken English and Comic Sans. What is this format called?",
+  "options": [
+   "Drake Hotline Bling",
+   "Woman Yelling at a Cat",
+   "Wojak",
+   "Doge"
+  ],
+  "correct_index": 3,
+  "explanation": "This is the Doge format: a Shiba Inu dog surrounded by short phrases in broken English and Comic Sans.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "guess-the-meme",
+  "question_type": "mcq",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "A meme format shows an anime character pointing at a butterfly and asking if it is a pigeon. What is this format called?",
+  "options": [
+   "Is This a Pigeon?",
+   "Pepe the Frog",
+   "Gigachad",
+   "Success Kid"
+  ],
+  "correct_index": 0,
+  "explanation": "This is the Is This a Pigeon? format: an anime character pointing at a butterfly and asking if it is a pigeon.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "guess-the-meme",
+  "question_type": "mcq",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "A meme format shows three panels showing panic, then calm, then panic again. What is this format called?",
+  "options": [
+   "Is This a Pigeon?",
+   "Panik Kalm Panik",
+   "Success Kid",
+   "Two Buttons"
+  ],
+  "correct_index": 1,
+  "explanation": "This is the Panik Kalm Panik format: three panels showing panic, then calm, then panic again.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "guess-the-meme",
+  "question_type": "mcq",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "A meme format shows a smiling older man whose eyes show he is hiding pain. What is this format called?",
+  "options": [
+   "Grumpy Cat",
+   "Hide the Pain Harold",
+   "Batman Slapping Robin",
+   "Surprised Pikachu"
+  ],
+  "correct_index": 1,
+  "explanation": "This is the Hide the Pain Harold format: a smiling older man whose eyes show he is hiding pain.",
+  "points": 200,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "guess-the-meme",
+  "question_type": "mcq",
+  "category": "trending",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "A meme format shows an ultra-muscular man with a chiselled jaw staring confidently at the camera. What is this format called?",
+  "options": [
+   "Rickroll",
+   "Pepe the Frog",
+   "Nyan Cat",
+   "Gigachad"
+  ],
+  "correct_index": 3,
+  "explanation": "This is the Gigachad format: an ultra-muscular man with a chiselled jaw staring confidently at the camera.",
+  "points": 200,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "emoji-meme",
+  "question_type": "emoji",
+  "category": "international",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Which meme does this emoji sequence describe? 🚶‍♂️👀💃😡",
+  "options": [
+   "Batman Slapping Robin",
+   "Distracted Boyfriend",
+   "Bernie Mittens",
+   "Drake Hotline Bling"
+  ],
+  "correct_index": 1,
+  "explanation": "This is the Distracted Boyfriend format: a man walking with his girlfriend turns to look at another woman while his girlfriend glares at him.",
+  "points": 100,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "emoji-meme",
+  "question_type": "emoji",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Which meme does this emoji sequence describe? 😰🔴🔴",
+  "options": [
+   "Two Buttons",
+   "Confused Math Lady",
+   "Gigachad",
+   "Expanding Brain"
+  ],
+  "correct_index": 0,
+  "explanation": "This is the Two Buttons format: a sweating man hesitating between two red buttons, unable to choose.",
+  "points": 100,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "emoji-meme",
+  "question_type": "emoji",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "hard",
+  "question_text": "Which meme does this emoji sequence describe? 🧠✨🌌",
+  "options": [
+   "Pawri Ho Rahi Hai",
+   "This Is Fine",
+   "Expanding Brain",
+   "One Does Not Simply"
+  ],
+  "correct_index": 2,
+  "explanation": "This is the Expanding Brain format: a series of images showing a brain glowing brighter as an idea gets stranger.",
+  "points": 300,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "emoji-meme",
+  "question_type": "emoji",
+  "category": "classic",
+  "language": "ur",
+  "difficulty": "hard",
+  "question_text": "یہ ایموجی ترتیب کس میم کو ظاہر کرتی ہے؟ 👶✊🏖️",
+  "options": [
+   "Gigachad",
+   "Success Kid",
+   "Mocking SpongeBob",
+   "Bernie Mittens"
+  ],
+  "correct_index": 1,
+  "explanation": "This is the Success Kid format: a toddler at the beach pumping his fist with a determined look.",
+  "points": 300,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "emoji-meme",
+  "question_type": "emoji",
+  "category": "classic",
+  "language": "roman-ur",
+  "difficulty": "hard",
+  "question_text": "Ye emoji sequence kis meme ko zahir karti hai? 🧙‍♂️🚶‍♂️🔥",
+  "options": [
+   "Pepe the Frog",
+   "One Does Not Simply",
+   "Panik Kalm Panik",
+   "Change My Mind"
+  ],
+  "correct_index": 1,
+  "explanation": "This is the One Does Not Simply format: a bearded man from a fantasy film warning that something is not simple.",
+  "points": 300,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "hidden-meme",
+  "question_type": "mcq",
+  "category": "trending",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Only a small cropped part of the image is visible: an orange jacket and a hand held up in refusal. Which meme is it from?",
+  "options": [
+   "Change My Mind",
+   "This Is Fine",
+   "Mocking SpongeBob",
+   "Drake Hotline Bling"
+  ],
+  "correct_index": 3,
+  "explanation": "This is the Drake Hotline Bling format: a singer in an orange jacket rejecting something in the top panel and approving something else in the bottom panel.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "hidden-meme",
+  "question_type": "mcq",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Only a small cropped part of the image is visible: a handwritten sign on a folding table. Which meme is it from?",
+  "options": [
+   "Change My Mind",
+   "Batman Slapping Robin",
+   "Hide the Pain Harold",
+   "Gigachad"
+  ],
+  "correct_index": 0,
+  "explanation": "This is the Change My Mind format: a man sitting at a table in the street with a sign inviting people to change his mind.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "hidden-meme",
+  "question_type": "mcq",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Only a small cropped part of the image is visible: an astronaut pointing a gun at another astronaut. Which meme is it from?",
+  "options": [
+   "One Does Not Simply",
+   "Confused Math Lady",
+   "Doge",
+   "Always Has Been"
+  ],
+  "correct_index": 3,
+  "explanation": "This is the Always Has Been format: two astronauts in space, one saying 'Oh yeah, it's all...' before the other points a gun.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "hidden-meme",
+  "question_type": "mcq",
+  "category": "animal",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "Only a small cropped part of the image is visible: a green frog's smug sideways glance. Which meme is it from?",
+  "options": [
+   "One Does Not Simply",
+   "Confused Math Lady",
+   "Nyan Cat",
+   "Pepe the Frog"
+  ],
+  "correct_index": 3,
+  "explanation": "This is the Pepe the Frog format: a green cartoon frog with many expressions, from smug to sad.",
+  "points": 200,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "hidden-meme",
+  "question_type": "mcq",
+  "category": "trending",
+  "language": "ur",
+  "difficulty": "hard",
+  "question_text": "تصویر کا صرف ایک چھوٹا سا حصہ نظر آ رہا ہے: a pair of handmade patterned mittens — یہ کس میم سے ہے؟",
+  "options": [
+   "Doge",
+   "Surprised Pikachu",
+   "Bernie Mittens",
+   "Nyan Cat"
+  ],
+  "correct_index": 2,
+  "explanation": "This is the Bernie Mittens format: a senator sitting bundled up in a winter coat and handmade mittens at an inauguration.",
+  "points": 300,
+  "time_limit_sec": 20
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "school-college",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Complete the caption: \"Never studied all semester. Failed the exam. Me:\" — what comes next?",
+  "options": [
+   "acts shocked at the result",
+   "smiles while suffering inside",
+   "stares sadly at the blank screen",
+   "points at each other in shock"
+  ],
+  "correct_index": 0,
+  "explanation": "The fitting ending is 'acts shocked at the result' — it matches the Surprised Pikachu setup.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "school-college",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Complete the caption: \"Me: going to sleep. My brain: remember that embarrassing thing from 2015.\" — what comes next?",
+  "options": [
+   "takes the exit into overthinking",
+   "learns the whole syllabus in one night",
+   "stares sadly at the blank screen",
+   "points at each other in shock"
+  ],
+  "correct_index": 0,
+  "explanation": "The fitting ending is 'takes the exit into overthinking' — it matches the Left Exit 12 setup.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "trending",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Complete the caption: \"When you and your friend wear the same shirt to class:\" — what comes next?",
+  "options": [
+   "reveals the shocking truth",
+   "smiles while suffering inside",
+   "demands a full meal at 2 AM",
+   "points at each other in shock"
+  ],
+  "correct_index": 3,
+  "explanation": "The fitting ending is 'points at each other in shock' — it matches the Spider-Man Pointing setup.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Complete the caption: \"Me waiting for the exam results, sitting in the corner:\" — what comes next?",
+  "options": [
+   "stares sadly at the blank screen",
+   "passes without even studying",
+   "learns the whole syllabus in one night",
+   "sits quietly, bundled up, unbothered"
+  ],
+  "correct_index": 3,
+  "explanation": "The fitting ending is 'sits quietly, bundled up, unbothered' — it matches the Bernie Mittens setup.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "trending",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Complete the caption: \"Me: I will save money this month. Also me: sees a 50% off sale.\" — what comes next?",
+  "options": [
+   "panics all over again",
+   "stares sadly at the blank screen",
+   "tries anyway and fails",
+   "buys three things I do not need"
+  ],
+  "correct_index": 3,
+  "explanation": "The fitting ending is 'buys three things I do not need' — it matches the Distracted Boyfriend setup.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "school-college",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "Complete the caption: \"Button 1: Sleep early. Button 2: One more video.\" — what comes next?",
+  "options": [
+   "acts shocked at the result",
+   "says 'this is fine' while everything burns",
+   "watches videos until 4 AM",
+   "learns the whole syllabus in one night"
+  ],
+  "correct_index": 2,
+  "explanation": "The fitting ending is 'watches videos until 4 AM' — it matches the Two Buttons setup.",
+  "points": 200,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "school-college",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "Complete the caption: \"Much study. Very tired. Such exam. Wow.\" — what comes next?",
+  "options": [
+   "takes the exit into overthinking",
+   "naps instead of revising",
+   "acts shocked at the result",
+   "sits quietly, bundled up, unbothered"
+  ],
+  "correct_index": 1,
+  "explanation": "The fitting ending is 'naps instead of revising' — it matches the Doge setup.",
+  "points": 200,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "pakistani",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "Complete the caption: \"Me pointing at a WhatsApp forward: 'Is this real news?'\" — what comes next?",
+  "options": [
+   "acts shocked at the result",
+   "believes every forwarded message",
+   "learns the whole syllabus in one night",
+   "says 'this is fine' while everything burns"
+  ],
+  "correct_index": 1,
+  "explanation": "The fitting ending is 'believes every forwarded message' — it matches the Is This a Pigeon? setup.",
+  "points": 200,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "school-college",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "Complete the caption: \"Exam tomorrow. Panik. Remember it is open book. Kalm. It is not open book. Panik.\" — what comes next?",
+  "options": [
+   "sits quietly, bundled up, unbothered",
+   "acts shocked at the result",
+   "panics all over again",
+   "watches videos until 4 AM"
+  ],
+  "correct_index": 2,
+  "explanation": "The fitting ending is 'panics all over again' — it matches the Panik Kalm Panik setup.",
+  "points": 200,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "office-life",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "Complete the caption: \"When the teacher says 'this will be on the test' and you were not listening:\" — what comes next?",
+  "options": [
+   "does everything perfectly, effortlessly",
+   "points at each other in shock",
+   "smiles while suffering inside",
+   "buys three things I do not need"
+  ],
+  "correct_index": 2,
+  "explanation": "The fitting ending is 'smiles while suffering inside' — it matches the Hide the Pain Harold setup.",
+  "points": 200,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "trending",
+  "language": "en",
+  "difficulty": "hard",
+  "question_text": "Complete the caption: \"Wakes up at 5 AM, studies, exercises, and never complains:\" — what comes next?",
+  "options": [
+   "learns the whole syllabus in one night",
+   "does everything perfectly, effortlessly",
+   "tries anyway and fails",
+   "acts shocked at the result"
+  ],
+  "correct_index": 1,
+  "explanation": "The fitting ending is 'does everything perfectly, effortlessly' — it matches the Gigachad setup.",
+  "points": 300,
+  "time_limit_sec": 20
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "school-college",
+  "language": "ur",
+  "difficulty": "hard",
+  "question_text": "کیپشن مکمل کریں: \"Sleeping 8 hours: no. One more episode at 3 AM: yes.\" — آگے کیا آتا ہے؟",
+  "options": [
+   "reveals the shocking truth",
+   "stays up all night watching videos",
+   "says 'this is fine' while everything burns",
+   "demands a full meal at 2 AM"
+  ],
+  "correct_index": 1,
+  "explanation": "The fitting ending is 'stays up all night watching videos' — it matches the Drake Hotline Bling setup.",
+  "points": 300,
+  "time_limit_sec": 20
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "pakistani",
+  "language": "ur",
+  "difficulty": "hard",
+  "question_text": "کیپشن مکمل کریں: \"Normal idea: study daily. Galaxy brain idea: study the night before the exam.\" — آگے کیا آتا ہے؟",
+  "options": [
+   "naps instead of revising",
+   "defends biryani with full confidence",
+   "passes without even studying",
+   "learns the whole syllabus in one night"
+  ],
+  "correct_index": 3,
+  "explanation": "The fitting ending is 'learns the whole syllabus in one night' — it matches the Expanding Brain setup.",
+  "points": 300,
+  "time_limit_sec": 20
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "school-college",
+  "language": "roman-ur",
+  "difficulty": "hard",
+  "question_text": "Caption mukammal karein: \"Guessed the answer on the exam. It was correct.\" — aage kya aata hai?",
+  "options": [
+   "passes without even studying",
+   "smiles while suffering inside",
+   "stays up all night watching videos",
+   "panics all over again"
+  ],
+  "correct_index": 0,
+  "explanation": "The fitting ending is 'passes without even studying' — it matches the Success Kid setup.",
+  "points": 300,
+  "time_limit_sec": 20
+ },
+ {
+  "game_mode": "complete-the-caption",
+  "question_type": "mcq",
+  "category": "food",
+  "language": "roman-ur",
+  "difficulty": "hard",
+  "question_text": "Caption mukammal karein: \"Biryani is the best food in the world. Change my mind.\" — aage kya aata hai?",
+  "options": [
+   "reveals the shocking truth",
+   "learns the whole syllabus in one night",
+   "defends biryani with full confidence",
+   "says 'this is fine' while everything burns"
+  ],
+  "correct_index": 2,
+  "explanation": "The fitting ending is 'defends biryani with full confidence' — it matches the Change My Mind setup.",
+  "points": 300,
+  "time_limit_sec": 20
+ },
+ {
+  "game_mode": "true-or-false",
+  "question_type": "true_false",
+  "category": "animal",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "True or false? The cat in Woman Yelling at a Cat is named Smudge, and the photo was taken at a dinner table.",
+  "options": [
+   "True",
+   "False",
+   "Partly true",
+   "Cannot be determined"
+  ],
+  "correct_index": 0,
+  "explanation": "The cat in Woman Yelling at a Cat is named Smudge, and the photo was taken at a dinner table.",
+  "points": 100,
+  "time_limit_sec": 20
+ },
+ {
+  "game_mode": "true-or-false",
+  "question_type": "true_false",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "True or false? This Is Fine was originally a scene from a TV cartoon.",
+  "options": [
+   "True",
+   "False",
+   "Partly true",
+   "Cannot be determined"
+  ],
+  "correct_index": 1,
+  "explanation": "False. This Is Fine comes from a webcomic called 'On Fire' by KC Green.",
+  "points": 100,
+  "time_limit_sec": 20
+ },
+ {
+  "game_mode": "true-or-false",
+  "question_type": "true_false",
+  "category": "gaming",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "True or false? Surprised Pikachu is a reaction image of Pikachu from the Pokémon cartoon.",
+  "options": [
+   "True",
+   "False",
+   "Partly true",
+   "Cannot be determined"
+  ],
+  "correct_index": 0,
+  "explanation": "Surprised Pikachu is a reaction image of Pikachu from the Pokémon cartoon.",
+  "points": 100,
+  "time_limit_sec": 20
+ },
+ {
+  "game_mode": "true-or-false",
+  "question_type": "true_false",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "True or false? Left Exit 12 was filmed during a real police chase.",
+  "options": [
+   "True",
+   "False",
+   "Partly true",
+   "Cannot be determined"
+  ],
+  "correct_index": 1,
+  "explanation": "False. Left Exit 12 is a format where the car swerves towards a labelled exit at the last moment.",
+  "points": 200,
+  "time_limit_sec": 20
+ },
+ {
+  "game_mode": "true-or-false",
+  "question_type": "true_false",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "True or false? Spider-Man Pointing comes from a 1960s Spider-Man cartoon where two Spider-Men meet.",
+  "options": [
+   "True",
+   "False",
+   "Partly true",
+   "Cannot be determined"
+  ],
+  "correct_index": 0,
+  "explanation": "Spider-Man Pointing comes from a 1960s Spider-Man cartoon where two Spider-Men meet.",
+  "points": 200,
+  "time_limit_sec": 20
+ }
 ]
