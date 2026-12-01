@@ -1,19 +1,18 @@
 /**
- * Picture lookup for game questions (real-photos update, 2026-12-01).
+ * Picture lookup for game questions (all-real-photos update, 2026-12-01).
  *
- * The Stage 1 seed has 150 text-only questions. Every question is about
+ * The seed has 35 text-only questions. Every question is about
  * one of 20 meme formats, or one of 15 caption scenes, so one real photo
  * per subject (35 JPGs in `assets/memes/`) covers every question in every
- * mode. The user rejected the earlier AI cartoon pictures and asked for
- * real photos: 23 are genuine stock photos (Pexels License, or public
- * domain NASA) and 12 are original photorealistic re-enactments of the
- * meme's scene, made for this app where no usable stock photo exists.
+ * mode. All 35 are real photographs (Pexels License, or public domain
+ * NASA) — no AI-generated images anywhere. Where no exact scene exists
+ * as free stock, the closest real photo is used instead (a real plush
+ * toy, real cosplayers, a real stressed office worker, etc.).
  * See `assets/memes/SOURCES.md` for the source and license of each file.
  *
  * Deliberately NOT used: the actual famous meme photos (the real
  * Distracted Boyfriend photo, the real Success Kid photo, Drake
  * music-video stills, Pikachu/Spider-Man/Pepe artwork) — all copyrighted.
- * The re-enactments stage the same joke with generic people/animals.
  *
  * Mapping (all client-side, no backend change — the app already receives
  * the correct answer text with each question):
