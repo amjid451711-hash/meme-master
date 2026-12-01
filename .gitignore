@@ -9,3 +9,6 @@ build/
 out/
 *.log
 .DS_Store
+
+# Build artifacts (APKs are distributed via GitHub Releases, not git)
+builds/
