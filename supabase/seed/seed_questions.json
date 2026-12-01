@@ -631,7 +631,7 @@
  },
  {
   "game_mode": "guess-the-meme-sound",
-  "question_type": "audio",
+  "question_type": "mcq",
   "category": "trending",
   "language": "en",
   "difficulty": "easy",
@@ -648,7 +648,7 @@
  },
  {
   "game_mode": "guess-the-meme-sound",
-  "question_type": "audio",
+  "question_type": "mcq",
   "category": "pakistani",
   "language": "roman-ur",
   "difficulty": "easy",
@@ -665,7 +665,7 @@
  },
  {
   "game_mode": "guess-the-meme-sound",
-  "question_type": "audio",
+  "question_type": "mcq",
   "category": "classic",
   "language": "en",
   "difficulty": "medium",
@@ -682,7 +682,7 @@
  },
  {
   "game_mode": "guess-the-meme-sound",
-  "question_type": "audio",
+  "question_type": "mcq",
   "category": "trending",
   "language": "en",
   "difficulty": "medium",
@@ -699,7 +699,7 @@
  },
  {
   "game_mode": "guess-the-meme-sound",
-  "question_type": "audio",
+  "question_type": "mcq",
   "category": "classic",
   "language": "ur",
   "difficulty": "hard",
