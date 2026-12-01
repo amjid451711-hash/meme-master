@@ -1,11 +1,19 @@
 /**
- * Picture lookup for game questions (pictures update, 2026-11-30).
+ * Picture lookup for game questions (real-photos update, 2026-12-01).
  *
  * The Stage 1 seed has 150 text-only questions. Every question is about
- * one of 20 meme formats, or one of 15 caption scenes, so one original
- * cartoon picture per subject (35 PNGs in `assets/memes/`) covers every
- * question in every mode. The pictures are ORIGINAL illustrations that
- * evoke each meme's joke — never copies of the real meme photos.
+ * one of 20 meme formats, or one of 15 caption scenes, so one real photo
+ * per subject (35 JPGs in `assets/memes/`) covers every question in every
+ * mode. The user rejected the earlier AI cartoon pictures and asked for
+ * real photos: 23 are genuine stock photos (Pexels License, or public
+ * domain NASA) and 12 are original photorealistic re-enactments of the
+ * meme's scene, made for this app where no usable stock photo exists.
+ * See `assets/memes/SOURCES.md` for the source and license of each file.
+ *
+ * Deliberately NOT used: the actual famous meme photos (the real
+ * Distracted Boyfriend photo, the real Success Kid photo, Drake
+ * music-video stills, Pikachu/Spider-Man/Pepe artwork) — all copyrighted.
+ * The re-enactments stage the same joke with generic people/animals.
  *
  * Mapping (all client-side, no backend change — the app already receives
  * the correct answer text with each question):
@@ -22,41 +30,41 @@
 import type { ImageSourcePropType } from 'react-native';
 
 const MEME_IMAGES: Record<string, ImageSourcePropType> = {
-  'always-has-been': require('../../assets/memes/always-has-been.png'),
-  'bernie-mittens': require('../../assets/memes/bernie-mittens.png'),
-  'change-my-mind': require('../../assets/memes/change-my-mind.png'),
-  'distracted-boyfriend': require('../../assets/memes/distracted-boyfriend.png'),
-  doge: require('../../assets/memes/doge.png'),
-  'drake-hotline-bling': require('../../assets/memes/drake-hotline-bling.png'),
-  'expanding-brain': require('../../assets/memes/expanding-brain.png'),
-  gigachad: require('../../assets/memes/gigachad.png'),
-  'hide-the-pain-harold': require('../../assets/memes/hide-the-pain-harold.png'),
-  'is-this-a-pigeon': require('../../assets/memes/is-this-a-pigeon.png'),
-  'left-exit-12': require('../../assets/memes/left-exit-12.png'),
-  'one-does-not-simply': require('../../assets/memes/one-does-not-simply.png'),
-  'panik-kalm-panik': require('../../assets/memes/panik-kalm-panik.png'),
-  'pepe-the-frog': require('../../assets/memes/pepe-the-frog.png'),
-  'spider-man-pointing': require('../../assets/memes/spider-man-pointing.png'),
-  'success-kid': require('../../assets/memes/success-kid.png'),
-  'surprised-pikachu': require('../../assets/memes/surprised-pikachu.png'),
-  'this-is-fine': require('../../assets/memes/this-is-fine.png'),
-  'two-buttons': require('../../assets/memes/two-buttons.png'),
-  'woman-yelling-at-a-cat': require('../../assets/memes/woman-yelling-at-a-cat.png'),
-  'shocked-at-result': require('../../assets/memes/shocked-at-result.png'),
-  'exit-into-overthinking': require('../../assets/memes/exit-into-overthinking.png'),
-  'points-at-each-other': require('../../assets/memes/points-at-each-other.png'),
-  'bundled-up-unbothered': require('../../assets/memes/bundled-up-unbothered.png'),
-  'buys-three-things': require('../../assets/memes/buys-three-things.png'),
-  'watches-videos-4am': require('../../assets/memes/watches-videos-4am.png'),
-  'naps-instead-of-revising': require('../../assets/memes/naps-instead-of-revising.png'),
-  'believes-forwarded-message': require('../../assets/memes/believes-forwarded-message.png'),
-  'panics-all-over-again': require('../../assets/memes/panics-all-over-again.png'),
-  'smiles-while-suffering': require('../../assets/memes/smiles-while-suffering.png'),
-  'does-everything-perfectly': require('../../assets/memes/does-everything-perfectly.png'),
-  'stays-up-all-night': require('../../assets/memes/stays-up-all-night.png'),
-  'learns-syllabus-one-night': require('../../assets/memes/learns-syllabus-one-night.png'),
-  'passes-without-studying': require('../../assets/memes/passes-without-studying.png'),
-  'defends-biryani': require('../../assets/memes/defends-biryani.png'),
+  'always-has-been': require('../../assets/memes/always-has-been.jpg'),
+  'bernie-mittens': require('../../assets/memes/bernie-mittens.jpg'),
+  'change-my-mind': require('../../assets/memes/change-my-mind.jpg'),
+  'distracted-boyfriend': require('../../assets/memes/distracted-boyfriend.jpg'),
+  doge: require('../../assets/memes/doge.jpg'),
+  'drake-hotline-bling': require('../../assets/memes/drake-hotline-bling.jpg'),
+  'expanding-brain': require('../../assets/memes/expanding-brain.jpg'),
+  gigachad: require('../../assets/memes/gigachad.jpg'),
+  'hide-the-pain-harold': require('../../assets/memes/hide-the-pain-harold.jpg'),
+  'is-this-a-pigeon': require('../../assets/memes/is-this-a-pigeon.jpg'),
+  'left-exit-12': require('../../assets/memes/left-exit-12.jpg'),
+  'one-does-not-simply': require('../../assets/memes/one-does-not-simply.jpg'),
+  'panik-kalm-panik': require('../../assets/memes/panik-kalm-panik.jpg'),
+  'pepe-the-frog': require('../../assets/memes/pepe-the-frog.jpg'),
+  'spider-man-pointing': require('../../assets/memes/spider-man-pointing.jpg'),
+  'success-kid': require('../../assets/memes/success-kid.jpg'),
+  'surprised-pikachu': require('../../assets/memes/surprised-pikachu.jpg'),
+  'this-is-fine': require('../../assets/memes/this-is-fine.jpg'),
+  'two-buttons': require('../../assets/memes/two-buttons.jpg'),
+  'woman-yelling-at-a-cat': require('../../assets/memes/woman-yelling-at-a-cat.jpg'),
+  'shocked-at-result': require('../../assets/memes/shocked-at-result.jpg'),
+  'exit-into-overthinking': require('../../assets/memes/exit-into-overthinking.jpg'),
+  'points-at-each-other': require('../../assets/memes/points-at-each-other.jpg'),
+  'bundled-up-unbothered': require('../../assets/memes/bundled-up-unbothered.jpg'),
+  'buys-three-things': require('../../assets/memes/buys-three-things.jpg'),
+  'watches-videos-4am': require('../../assets/memes/watches-videos-4am.jpg'),
+  'naps-instead-of-revising': require('../../assets/memes/naps-instead-of-revising.jpg'),
+  'believes-forwarded-message': require('../../assets/memes/believes-forwarded-message.jpg'),
+  'panics-all-over-again': require('../../assets/memes/panics-all-over-again.jpg'),
+  'smiles-while-suffering': require('../../assets/memes/smiles-while-suffering.jpg'),
+  'does-everything-perfectly': require('../../assets/memes/does-everything-perfectly.jpg'),
+  'stays-up-all-night': require('../../assets/memes/stays-up-all-night.jpg'),
+  'learns-syllabus-one-night': require('../../assets/memes/learns-syllabus-one-night.jpg'),
+  'passes-without-studying': require('../../assets/memes/passes-without-studying.jpg'),
+  'defends-biryani': require('../../assets/memes/defends-biryani.jpg'),
 };
 
 /** Meme format name (as it appears in the answers) -> picture slug. */
