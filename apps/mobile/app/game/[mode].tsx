@@ -1,8 +1,9 @@
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Alert, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
-import { ErrorState, GameButton, LoadingSkeleton, MemeImage, ScorePop, TimerRing } from '../../src/components';
+import { Alert, Image, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
+import { ErrorState, GameButton, LoadingSkeleton, MemeImage, ScorePop, SoundPlayer, TimerRing } from '../../src/components';
 import { getQuestionImage } from '../../src/data/memeImages';
+import { getAnswerSoundPhoto, getQuestionSound } from '../../src/data/memeSounds';
 import { getMode } from '../../src/data/modes';
 import { useAuth } from '../../src/services/auth';
 import {
@@ -24,6 +25,7 @@ import { useTheme } from '../../src/theme';
  * mode's live questions (active + approved only). After the 2026-12-01
  * dedupe the four format modes hold 5 questions each, so their rounds
  * are 5 questions; complete-the-caption holds 15, so its rounds are 10.
+ * The sound mode (2026-12-01) holds 5 questions, so its rounds are 5.
  * Every question is scored
  * SERVER-side through the designed Edge Function path (see
  * src/services/game.ts): one `start-session` per question when the
@@ -49,10 +51,11 @@ import { useTheme } from '../../src/theme';
  *
  * Pictures (2026-11-30): every question now shows an original cartoon
  * picture of the meme it is about (see src/data/memeImages.ts — 35
- * pictures, one per meme format and one per caption scene). Sound and
- * video clues are still described in words — the seed has no audio or
- * video files — but the picture shows the meme the clue comes from.
- * Real video playback is not in this build.
+ * pictures, one per meme format and one per caption scene). Sound mode
+ * (2026-12-01): guess-the-meme-sound plays a real meme sound instead
+ * (see src/data/memeSounds.ts — 5 sounds + photos) and its 3 answer
+ * options show the meme's photo next to its name. Real video playback
+ * is not in this build.
  */
 
 type Phase = 'instructions' | 'loading' | 'playing' | 'feedback' | 'result';
@@ -92,6 +95,7 @@ const CLUE_NOTES: Record<string, string> = {
   'hidden-meme': 'Only a small cropped detail is described — name the meme from that detail.',
   'emoji-meme': 'Decode the emoji sequence in the question.',
   'true-or-false': 'Read the statement and pick the right verdict from the four options.',
+  'guess-the-meme-sound': 'Tap Play to hear the meme sound — then pick the meme it belongs to from the 3 options.',
 };
 
 export default function GameScreen() {
@@ -482,7 +486,11 @@ export default function GameScreen() {
         <View style={[styles.sheet, { backgroundColor: theme.colors.surface }]}>
           <Text style={[styles.sheetTitle, { color: theme.colors.text }]}>How to play</Text>
           <Text style={[styles.sheetBody, { color: theme.colors.muted }]}>
-            • Each round draws live questions from this mode.{'\n'}• Every question shows a picture of the meme it is about.{'\n'}• Each question has its own timer — shown on
+            • Each round draws live questions from this mode.{'\n'}
+            {mode.id === 'guess-the-meme-sound'
+              ? '• Every question plays a meme sound — tap Play to hear it, then pick the meme from the 3 options.'
+              : '• Every question shows a picture of the meme it is about.'}
+            {'\n'}• Each question has its own timer — shown on
             the screen.{'\n'}• Scoring is done on the server: base points by difficulty (easy 100, medium 200, hard 300,
             expert 500) + time bonus up to 50% of base for fast answers + streak bonus for consecutive correct
             answers.{'\n'}• A correct answer earns coins by difficulty (easy 5, medium 10, hard 15, expert 25) and 1 XP
@@ -591,6 +599,8 @@ export default function GameScreen() {
   const visibleAnswers = current.answers.filter((a) => !eliminated.includes(a.id));
   const correctAnswer = current.answers.find((a) => a.isCorrect);
   const imageSource = getQuestionImage(current);
+  const isSoundMode = mode.id === 'guess-the-meme-sound';
+  const soundSource = isSoundMode ? getQuestionSound(current) : null;
   const showFeedback = phase === 'feedback' && feedback !== null;
 
   return (
@@ -605,7 +615,11 @@ export default function GameScreen() {
         </View>
       </View>
 
-      {imageSource ? <MemeImage key={current.id} source={imageSource} /> : null}
+      {isSoundMode && sessionState === 'ready' && soundSource ? (
+        <SoundPlayer key={current.id} source={soundSource} />
+      ) : !isSoundMode && imageSource ? (
+        <MemeImage key={current.id} source={imageSource} />
+      ) : null}
 
       <Text style={[styles.question, { color: theme.colors.text }]}>{current.questionText}</Text>
 
@@ -637,6 +651,7 @@ export default function GameScreen() {
             const isSelected = selectedId === option.id;
             const isCorrect = option.isCorrect;
             const reveal = showFeedback || selectedId !== null;
+            const optionPhoto = isSoundMode ? getAnswerSoundPhoto(option.text) : null;
             const bg = !reveal
               ? theme.colors.surface
               : isCorrect
@@ -649,7 +664,12 @@ export default function GameScreen() {
                 key={option.id}
                 onPress={() => answer(option.id)}
                 disabled={selectedId !== null || submitting || phase !== 'playing'}
-                style={[styles.option, { backgroundColor: bg, borderColor: theme.colors.border }]}>
+                style={[
+                  styles.option,
+                  { backgroundColor: bg, borderColor: theme.colors.border },
+                  optionPhoto ? styles.optionWithPhoto : null,
+                ]}>
+                {optionPhoto ? <Image source={optionPhoto} style={styles.optionImage} /> : null}
                 <Text
                   style={[
                     styles.optionText,
@@ -734,7 +754,9 @@ const styles = StyleSheet.create({
   hintRow: { alignItems: 'flex-start', marginTop: 4 },
   howLink: { fontSize: 15, fontWeight: '700', marginTop: 12, textAlign: 'center' },
   option: { borderRadius: 14, borderWidth: 1, padding: 16 },
+  optionImage: { borderRadius: 10, height: 56, width: 56 },
   optionText: { fontSize: 16, fontWeight: '700' },
+  optionWithPhoto: { alignItems: 'center', flexDirection: 'row', gap: 12 },
   question: { fontSize: 19, fontWeight: '800', lineHeight: 26 },
   resultActions: { gap: 10, marginTop: 8 },
   sheet: { borderRadius: 16, gap: 8, padding: 16 },

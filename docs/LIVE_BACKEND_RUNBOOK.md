@@ -162,3 +162,19 @@ Repo files updated to match: `supabase/seed/seed_questions.json` +
 (5 entries), game-screen instructions (no "10 questions" claim).
 Verify after running (the migration's own SELECTs): **questions 35,
 answers 140, active modes 5**; per-mode counts 5/5/5/5/15.
+
+## I. Sound mode (2026-12-01) — migration 0008
+User decision: PUBG-style sound game — a meme sound plays, 3 meme options.
+`supabase/migrations/0008_sound_mode.sql` (paste the whole file in the SQL
+Editor, same window as §B):
+1. Re-adds the `guess-the-meme-sound` mode row (deleted by 0007).
+2. Inserts 5 sound questions + 15 answers (deterministic UUIDv5 ids, same
+   as `supabase/seed/seed_questions.sql` — ON CONFLICT DO NOTHING).
+App side: `expo-audio` (~58.0.12, `npx expo install expo-audio`) +
+`src/data/memeSounds.ts` (sound + photo map) + `src/components/SoundPlayer.tsx`
+(auto-plays per question, replay button, playsInSilentMode) — wired in
+`app/game/[mode].tsx` (sound player replaces the picture; options show the
+meme's photo). Sounds are real CC0 recordings or generated speech, photos
+real stock — see `apps/mobile/assets/sounds/SOURCES.md`.
+Verify after running (the migration's own SELECTs): **questions 40,
+answers 155, active modes 6**; per-mode counts 5/5/5/5/15/5.

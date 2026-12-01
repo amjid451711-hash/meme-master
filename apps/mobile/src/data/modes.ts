@@ -9,7 +9,11 @@
  * questions deleted, entries removed here). Each of the 20 meme formats now
  * lives in exactly one of the 5 kept modes (5 questions per mode), and the
  * 15 complete-the-caption scenes are unique to that mode — 35 questions total.
- * The removed modes can be re-added from git history if ever wanted back.
+ * SOUND MODE RETURNS 2026-12-01 (user decision — a PUBG-style sound game):
+ * guess-the-meme-sound is back with 5 NEW sound-memes (Hansny Wala, Baji,
+ * Sad Trombone, Airhorn, Record Scratch) that appear in no other mode —
+ * 6 active modes, 40 questions total. The removed modes can be re-added
+ * from git history if ever wanted back.
  *
  * This list mirrors the live `game_modes` seed (migration 0001 + 0007) — the
  * DB status is authoritative at runtime (see src/services/catalog.ts)
@@ -41,6 +45,7 @@ export const MODES: GameMode[] = [
   { id: 'hidden-meme', title: 'Hidden Meme', tagline: 'Find the meme hiding in the image.', category: 'Guess', difficulty: 'Medium', stage: 1, enabled: true, emoji: '🔍' },
   { id: 'complete-the-caption', title: 'Complete the Caption', tagline: 'Finish the punchline.', category: 'Guess', difficulty: 'Medium', stage: 1, enabled: true, emoji: '✍️' },
   { id: 'true-or-false', title: 'True or False', tagline: 'Meme facts — true or false?', category: 'Speed', difficulty: 'Easy', stage: 1, enabled: true, emoji: '✅' },
+  { id: 'guess-the-meme-sound', title: 'Guess the Meme Sound', tagline: 'Hear the sound, name the meme.', category: 'Guess', difficulty: 'Easy', stage: 1, enabled: true, emoji: '🔊' },
   { id: 'meme-differences', title: 'Meme Differences', tagline: 'Spot the differences.', category: 'Challenge', difficulty: 'Medium', stage: 2, enabled: false, emoji: '👀' },
   { id: 'meme-puzzle', title: 'Meme Puzzle', tagline: 'Solve the meme puzzle.', category: 'Challenge', difficulty: 'Hard', stage: 2, enabled: false, emoji: '🧩' },
   { id: 'meme-battle', title: 'Meme Battle', tagline: 'Head-to-head meme duel.', category: 'Social', difficulty: 'Hard', stage: 3, enabled: false, emoji: '⚔️' },

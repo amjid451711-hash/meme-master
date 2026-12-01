@@ -2,13 +2,15 @@
  * Live catalog (Stage 1, Step 4) — Home + Play hub read from Supabase.
  *
  * Sources of truth in the live database (meme-master, ref
- * owzfpenjxdubaliycufn; migrations 0001–0007, seed verified 35
- * questions / 140 answers after the 2026-12-01 dedupe):
+ * owzfpenjxdubaliycufn; migrations 0001–0008, seed verified 40
+ * questions / 155 answers after the 2026-12-01 sound-mode return):
  *   meme_categories — 12 rows, ordered by sort_order.
  *   game_modes      — 20 rows; status 'active' means playable in
- *                     Stage 1. The DB is authoritative: its 5 active
+ *                     Stage 1. The DB is authoritative: its 6 active
  *                     modes are guess-the-meme, emoji-meme,
- *                     hidden-meme, complete-the-caption, true-or-false.
+ *                     hidden-meme, complete-the-caption, true-or-false,
+ *                     guess-the-meme-sound (returned 2026-12-01 with 5
+ *                     new sound-memes by migration 0008).
  *                     (The 5 similar modes were removed 2026-12-01 by
  *                     migration 0007; meme-differences / meme-puzzle
  *                     are coming_soon in the DB even though an earlier

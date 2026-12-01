@@ -628,5 +628,90 @@
   "explanation": "Spider-Man Pointing comes from a 1960s Spider-Man cartoon where two Spider-Men meet.",
   "points": 200,
   "time_limit_sec": 20
+ },
+ {
+  "game_mode": "guess-the-meme-sound",
+  "question_type": "audio",
+  "category": "trending",
+  "language": "en",
+  "difficulty": "easy",
+  "question_text": "Listen to the sound and guess which meme it is! 🔊",
+  "options": [
+   "Hansny Wala",
+   "Baji",
+   "Sad Trombone"
+  ],
+  "correct_index": 0,
+  "explanation": "This is the Hansny Wala meme sound — a big crowd laugh.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "guess-the-meme-sound",
+  "question_type": "audio",
+  "category": "pakistani",
+  "language": "roman-ur",
+  "difficulty": "easy",
+  "question_text": "Awaz suno aur pehchano — ye kis meme ki awaz hai? 🔊",
+  "options": [
+   "Hansny Wala",
+   "Baji",
+   "Airhorn"
+  ],
+  "correct_index": 1,
+  "explanation": "This is the Baji meme sound — a funny elder-sister voice line in Roman Urdu.",
+  "points": 100,
+  "time_limit_sec": 30
+ },
+ {
+  "game_mode": "guess-the-meme-sound",
+  "question_type": "audio",
+  "category": "classic",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "A sad sound plays after a big fail. Which meme sound is it? 🔊",
+  "options": [
+   "Record Scratch",
+   "Sad Trombone",
+   "Hansny Wala"
+  ],
+  "correct_index": 1,
+  "explanation": "This is the Sad Trombone meme sound — the classic 'wah wah wah' after a fail.",
+  "points": 200,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "guess-the-meme-sound",
+  "question_type": "audio",
+  "category": "trending",
+  "language": "en",
+  "difficulty": "medium",
+  "question_text": "A loud hype sound blasts out. Which meme sound is it? 🔊",
+  "options": [
+   "Sad Trombone",
+   "Airhorn",
+   "Baji"
+  ],
+  "correct_index": 1,
+  "explanation": "This is the Airhorn meme sound — the classic hype blast.",
+  "points": 200,
+  "time_limit_sec": 25
+ },
+ {
+  "game_mode": "guess-the-meme-sound",
+  "question_type": "audio",
+  "category": "classic",
+  "language": "ur",
+  "difficulty": "hard",
+  "question_text": "یہ آواز سنو — یہ کس میم کی آواز ہے؟ 🔊",
+  "options": [
+   "Airhorn",
+   "Baji",
+   "Record Scratch"
+  ],
+  "correct_index": 2,
+  "explanation": "This is the Record Scratch meme sound — the classic 'wait a minute' moment.",
+  "points": 300,
+  "time_limit_sec": 25
  }
 ]

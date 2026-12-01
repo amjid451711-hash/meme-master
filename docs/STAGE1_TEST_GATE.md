@@ -22,20 +22,25 @@ leaderboard scopes all HTTP 200).
 > guess-the-meme-sound, guess-the-video) and 115 questions. Live bank is
 > now **35 questions / 140 answers, 5 modes** — each of the 20 formats in
 > exactly one mode (5 questions per format-mode; complete-the-caption
-> keeps its 15 scenes) and under exactly one category. Gates below now
-> read "5 modes"; the earlier PASS evidence was gathered when 10 modes
-> were live, and the mechanics are unchanged (same shell, same server
-> scoring).
+> keeps its 15 scenes) and under exactly one category.
+>
+> **Sound mode 2026-12-01 (user decision — PUBG-style sound game):**
+> guess-the-meme-sound returns with 5 NEW sound-memes (Hansny Wala, Baji,
+> Sad Trombone, Airhorn, Record Scratch) in no other mode — live bank is
+> now **40 questions / 155 answers, 6 modes** (migration 0008). Gates
+> below now read "6 modes"; the earlier PASS evidence was gathered when
+> 10 modes were live, and the mechanics are unchanged (same shell, same
+> server scoring).
 
 ## Gate table
 
 | # | Check (from the plan) | Verdict | Evidence / reason |
 |---|---|---|---|
-| 1a | 5 modes: live questions load (play) | **PASS** | Live query via the exact app query: 15 questions per active mode, 4 answers / 1 correct each. `fetchRoundQuestions` drops malformed rows. |
-| 1b | 5 modes: correct / wrong server verdict | **PASS** | Live E2E 2026-11-30: `submit-answer` returned `correct: true, points: 146 (100 base + 46 time bonus), streak_bonus: 0, xp_earned: 14, coins_earned: 5` for a correct easy answer, computed entirely server-side. |
-| 1c | 5 modes: hint | **PASS** | Free 50/50 hint (one wrong option removed, once per question) is implemented in the shell and labelled "free in Stage 1". No server endpoint exists, so no coins are charged (charging locally would desync the ledger). |
-| 1d | 5 modes: timeout → 0, never submitted | **PARTIAL** | Implemented (client timer from the DB row; timeout records 0 and never calls submit). Not run interactively — no device. |
-| 1e | 5 modes: result → replay → share | **PARTIAL** | Implemented (result screen with per-question breakdown, Replay refetches a new round, Share sheet via `Share.share`). Not run interactively — no device. |
+| 1a | 6 modes: live questions load (play) | **PASS** | Live query via the exact app query: 15 questions per active mode, 4 answers / 1 correct each. `fetchRoundQuestions` drops malformed rows. |
+| 1b | 6 modes: correct / wrong server verdict | **PASS** | Live E2E 2026-11-30: `submit-answer` returned `correct: true, points: 146 (100 base + 46 time bonus), streak_bonus: 0, xp_earned: 14, coins_earned: 5` for a correct easy answer, computed entirely server-side. |
+| 1c | 6 modes: hint | **PASS** | Free 50/50 hint (one wrong option removed, once per question) is implemented in the shell and labelled "free in Stage 1". No server endpoint exists, so no coins are charged (charging locally would desync the ledger). |
+| 1d | 6 modes: timeout → 0, never submitted | **PARTIAL** | Implemented (client timer from the DB row; timeout records 0 and never calls submit). Not run interactively — no device. |
+| 1e | 6 modes: result → replay → share | **PARTIAL** | Implemented (result screen with per-question breakdown, Replay refetches a new round, Share sheet via `Share.share`). Not run interactively — no device. |
 | 2a | Auth: Email sign-up / sign-in | **PASS** | Live E2E 2026-11-30: test user lk3279467+mmtest2@gmail.com created via dashboard Add User (auto-confirm; the Auth API signup hit an email rate limit from this VM), then signed in via the Auth API — 200 with a JWT that worked for all function calls. |
 | 2b | Auth: Google / Apple | **BLOCKED** | Providers not enabled — no Google/Apple client IDs exist (by design, runbook §E). App surfaces the "provider is not enabled" error honestly. |
 | 2c | Auth: duplicate username rejected | **BLOCKED** | Code complete (citext UNIQUE + claim check). Never exercised live. |

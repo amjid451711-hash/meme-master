@@ -10,5 +10,6 @@ export { LoadingSkeleton } from './LoadingSkeleton';
 export { MemeImage } from './MemeImage';
 export { MemeCard } from './MemeCard';
 export { ScorePop } from './ScorePop';
+export { SoundPlayer } from './SoundPlayer';
 export { TimerRing } from './TimerRing';
 export { XPBar } from './XPBar';
